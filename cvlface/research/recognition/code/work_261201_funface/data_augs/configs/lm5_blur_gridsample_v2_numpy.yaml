@@ -1,0 +1,30 @@
+# gridsample_v2_numpy + 五点局部高斯模糊 (work_261201, 参数由用户 2026-11-28 定):
+#   五个点各自独立以 prob 触发; 圆心取检测记录的点(换算到 112 对齐图上, 不抖动); 半径在
+#   radius_min~radius_max (最大 15)、强度 sigma 在 sigma_min~sigma_max (最高 3) 内各自均匀随机;
+#   圆内换成高斯模糊后的图, 边缘 feather 像素渐变; 在随机仿射之前做; fibo 与真实图同等对待.
+#   只在 s2 / s4 阶段使用 (见 scripts/train/four_stage.sh), s1 / s3 不做.
+#   五点文件与 train_rec_v4 的行号对齐, 两台机器同路径 (/data1/dataset_260918/train_rec_v4_lm5_pts.npy,
+#   card8 上经软链实际落在 /data1/dataset_0918/rec).
+# 其余参数与 gridsample_v2_numpy.yaml 逐字相同.
+augmentation_version: 'lm5_blur_gridsample_v2_numpy'
+aug_params: { 'scale_min': 0.8,
+              'scale_max': 1.2,
+              'rot_prob': 0.2,
+              'max_rot': 20,
+              'hflip_prob': 0.5,
+              'extra_offset': 0.1,
+              'photometric_num_ops': 2,
+              'photometric_magnitude': 14,
+              'photometric_magnitude_offset': 9,
+              'photometric_num_magnitude_bins': 31,
+              'blur_magnitude': 1.0,
+              'blur_prob': 0.2,
+              'cutout_prob': 0.2,
+              'lm5_blur': { 'pts_path': '/data1/dataset_260918/train_rec_v4_lm5_pts.npy',
+                            'prob': 0.2,
+                            'radius_min': 12.0,
+                            'radius_max': 15.0,
+                            'sigma_min': 1.5,
+                            'sigma_max': 3.0,
+                            'feather': 6.0 } }
+disable_aug_during_warmup: False
