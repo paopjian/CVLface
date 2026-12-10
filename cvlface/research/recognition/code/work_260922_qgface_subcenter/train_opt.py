@@ -478,15 +478,19 @@ if __name__ == '__main__':
     is_best_tracker = IsBestTracker(fabric)
     
     # 初始化早停监视器
-    early_stopping = EarlyStoppingMonitor(patience=10)
+    # 早停开关 (2026-11-03): TRAIN_EARLY_STOP=0 时禁用全部早停 (patience 置 1e9,
+    # 常规轮次内必不触发); 默认不设该变量保持原 patience=10 行为。
+    # subcenter_ft2_260922 / qgface_subcenter_ft2_260922 战役要求固定轮次不早停。
+    _es_patience = 10 ** 9 if os.environ.get('TRAIN_EARLY_STOP', '1') == '0' else 10
+    early_stopping = EarlyStoppingMonitor(patience=_es_patience)
 
     # 基于改进幅度的早停监控器
     improvement_monitors = [
         # work_260922_34t/tpir_at_far_1e-10: 10个epoch没有提升0.5%则早停 (mode='max', 越大越好)
-        MetricImprovementMonitor(metric_name='work_260922_34t/tpir_at_far_1e-10', patience=10, min_improvement=0.005, mode='max', relative=True),
+        MetricImprovementMonitor(metric_name='work_260922_34t/tpir_at_far_1e-10', patience=_es_patience, min_improvement=0.005, mode='max', relative=True),
     ]
     # train/mean_loss: 5个epoch没有降低0.1则早停 (mode='min', 绝对值)
-    loss_improvement_monitor = MetricImprovementMonitor(metric_name='train/mean_loss', patience=10, min_improvement=0.1, mode='min', relative=False)
+    loss_improvement_monitor = MetricImprovementMonitor(metric_name='train/mean_loss', patience=_es_patience, min_improvement=0.1, mode='min', relative=False)
     
     
     tic = time.time()
