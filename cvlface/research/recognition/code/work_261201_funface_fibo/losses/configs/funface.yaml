@@ -1,0 +1,10 @@
+# FunFace (FG 2026, arXiv 2604.26598) — 官方代码移植, 默认超参与官方一致
+# mixing_factor = CR 权重 (官方语义, 默认 0.1);
+# 注意论文 Eq.10 的 lambda 方向与之相反 (论文语义 = CR 占 0.9), 如试另一方向改 0.9
+margin_loss_name: 'funface'
+interclass_filtering_threshold: 0
+m: 0.4
+h: 0.333
+t_alpha: 0.01
+mixing_factor: 0.1
+cr_eps: 1.0e-5

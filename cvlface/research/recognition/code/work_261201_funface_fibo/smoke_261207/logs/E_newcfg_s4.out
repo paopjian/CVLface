@@ -1,0 +1,581 @@
+[smoke] host=qingsi stage=s4 batches/epoch=100 gpus=8 bs=128 workdir=/root/zhaokj/CVLface/cvlface/research/recognition/code/work_261201_funface_fibo classifiers=configs/partial_fc_subcenter_k3_strat_fibo04.yaml  log=/root/zhaokj/CVLface/cvlface/research/recognition/code/work_261201_funface_fibo/smoke_261207/logs/smoke_v4_s4_strat_fibo04.log
+Failed to load /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so
+Failed to load /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so
+Failed to load /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so
+Failed to load /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so
+Failed to load /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so
+Failed to load /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so
+Failed to load /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so
+Failed to load /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so
+Failed to load /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so
+Failed to load /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so
+W1207 13:33:07.395000 949938 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1207 13:33:07.419000 949938 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1207 13:33:07.424000 949941 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1207 13:33:07.425000 949934 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1207 13:33:07.448000 949941 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1207 13:33:07.449000 949934 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1207 13:33:07.457000 949940 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1207 13:33:07.481000 949940 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Failed to load /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so
+Failed to load /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so
+W1207 13:33:07.542000 949937 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1207 13:33:07.569000 949937 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1207 13:33:07.706000 949936 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1207 13:33:07.730000 949936 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Failed to load /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so
+Failed to load /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so
+W1207 13:33:08.002000 949935 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1207 13:33:08.027000 949935 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Failed to load /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so
+Failed to load /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so
+W1207 13:33:08.275000 949939 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1207 13:33:08.299000 949939 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+PR_SET_THP_DISABLE 已生效 (本进程禁用 THP 缺页)
+/root/zhaokj/CVLface/cvlface/research/recognition/code/work_261201_funface_fibo/config.py:26: UserWarning: 
+The version_base parameter is not specified.
+Please specify a compatability version level, or None.
+Will assume defaults for version 1.1
+  initialize(config_path="./", job_name="configs")
+PR_SET_THP_DISABLE 已生效 (本进程禁用 THP 缺页)
+/root/zhaokj/CVLface/cvlface/research/recognition/code/work_261201_funface_fibo/config.py:26: UserWarning: 
+The version_base parameter is not specified.
+Please specify a compatability version level, or None.
+Will assume defaults for version 1.1
+  initialize(config_path="./", job_name="configs")
+has_override configs/step_sgd.yaml
+has_override iresnet/configs/v1_ir101.yaml
+has_override configs/dataset_v4_train_c82.yaml
+has_override configs/lm5_blur_gridsample_v2_numpy.yaml
+has_override configs/funface.yaml
+has_override configs/partial_fc_subcenter_k3_strat_fibo04.yaml
+has_override configs/skip_eval.yaml
+has_override configs/full.yaml
+PR_SET_THP_DISABLE 已生效 (本进程禁用 THP 缺页)
+/root/zhaokj/CVLface/cvlface/research/recognition/code/work_261201_funface_fibo/config.py:26: UserWarning: 
+The version_base parameter is not specified.
+Please specify a compatability version level, or None.
+Will assume defaults for version 1.1
+  initialize(config_path="./", job_name="configs")
+PR_SET_THP_DISABLE 已生效 (本进程禁用 THP 缺页)
+/root/zhaokj/CVLface/cvlface/research/recognition/code/work_261201_funface_fibo/config.py:26: UserWarning: 
+The version_base parameter is not specified.
+Please specify a compatability version level, or None.
+Will assume defaults for version 1.1
+  initialize(config_path="./", job_name="configs")
+has_override configs/step_sgd.yaml
+has_override iresnet/configs/v1_ir101.yaml
+has_override configs/dataset_v4_train_c82.yaml
+has_override configs/lm5_blur_gridsample_v2_numpy.yaml
+has_override configs/funface.yaml
+has_override configs/partial_fc_subcenter_k3_strat_fibo04.yaml
+has_override configs/skip_eval.yaml
+has_override configs/full.yaml
+has_override configs/step_sgd.yaml
+has_override iresnet/configs/v1_ir101.yaml
+has_override configs/dataset_v4_train_c82.yaml
+has_override configs/lm5_blur_gridsample_v2_numpy.yaml
+has_override configs/funface.yaml
+has_override configs/partial_fc_subcenter_k3_strat_fibo04.yaml
+has_override configs/skip_eval.yaml
+has_override configs/full.yaml
+Using bfloat16 Automatic Mixed Precision (AMP)
+has_override configs/step_sgd.yaml
+has_override iresnet/configs/v1_ir101.yaml
+has_override configs/dataset_v4_train_c82.yaml
+has_override configs/lm5_blur_gridsample_v2_numpy.yaml
+has_override configs/funface.yaml
+has_override configs/partial_fc_subcenter_k3_strat_fibo04.yaml
+has_override configs/skip_eval.yaml
+has_override configs/full.yaml
+Initializing distributed: GLOBAL_RANK: 7, MEMBER: 8/8
+Initializing distributed: GLOBAL_RANK: 2, MEMBER: 3/8
+Initializing distributed: GLOBAL_RANK: 0, MEMBER: 1/8
+Initializing distributed: GLOBAL_RANK: 4, MEMBER: 5/8
+PR_SET_THP_DISABLE 已生效 (本进程禁用 THP 缺页)
+/root/zhaokj/CVLface/cvlface/research/recognition/code/work_261201_funface_fibo/config.py:26: UserWarning: 
+The version_base parameter is not specified.
+Please specify a compatability version level, or None.
+Will assume defaults for version 1.1
+  initialize(config_path="./", job_name="configs")
+PR_SET_THP_DISABLE 已生效 (本进程禁用 THP 缺页)
+/root/zhaokj/CVLface/cvlface/research/recognition/code/work_261201_funface_fibo/config.py:26: UserWarning: 
+The version_base parameter is not specified.
+Please specify a compatability version level, or None.
+Will assume defaults for version 1.1
+  initialize(config_path="./", job_name="configs")
+PR_SET_THP_DISABLE 已生效 (本进程禁用 THP 缺页)
+/root/zhaokj/CVLface/cvlface/research/recognition/code/work_261201_funface_fibo/config.py:26: UserWarning: 
+The version_base parameter is not specified.
+Please specify a compatability version level, or None.
+Will assume defaults for version 1.1
+  initialize(config_path="./", job_name="configs")
+PR_SET_THP_DISABLE 已生效 (本进程禁用 THP 缺页)
+/root/zhaokj/CVLface/cvlface/research/recognition/code/work_261201_funface_fibo/config.py:26: UserWarning: 
+The version_base parameter is not specified.
+Please specify a compatability version level, or None.
+Will assume defaults for version 1.1
+  initialize(config_path="./", job_name="configs")
+has_override configs/step_sgd.yaml
+has_override iresnet/configs/v1_ir101.yaml
+has_override configs/dataset_v4_train_c82.yaml
+has_override configs/lm5_blur_gridsample_v2_numpy.yaml
+has_override configs/funface.yaml
+has_override configs/partial_fc_subcenter_k3_strat_fibo04.yaml
+has_override configs/skip_eval.yaml
+has_override configs/full.yaml
+has_override configs/step_sgd.yaml
+has_override iresnet/configs/v1_ir101.yaml
+has_override configs/dataset_v4_train_c82.yaml
+has_override configs/lm5_blur_gridsample_v2_numpy.yaml
+has_override configs/funface.yaml
+has_override configs/partial_fc_subcenter_k3_strat_fibo04.yaml
+has_override configs/skip_eval.yaml
+has_override configs/full.yaml
+has_override configs/step_sgd.yaml
+has_override iresnet/configs/v1_ir101.yaml
+has_override configs/dataset_v4_train_c82.yaml
+has_override configs/lm5_blur_gridsample_v2_numpy.yaml
+has_override configs/funface.yaml
+has_override configs/partial_fc_subcenter_k3_strat_fibo04.yaml
+has_override configs/skip_eval.yaml
+has_override configs/full.yaml
+has_override configs/step_sgd.yaml
+has_override iresnet/configs/v1_ir101.yaml
+has_override configs/dataset_v4_train_c82.yaml
+has_override configs/lm5_blur_gridsample_v2_numpy.yaml
+has_override configs/funface.yaml
+has_override configs/partial_fc_subcenter_k3_strat_fibo04.yaml
+has_override configs/skip_eval.yaml
+has_override configs/full.yaml
+Initializing distributed: GLOBAL_RANK: 6, MEMBER: 7/8
+Initializing distributed: GLOBAL_RANK: 3, MEMBER: 4/8
+Initializing distributed: GLOBAL_RANK: 1, MEMBER: 2/8
+Initializing distributed: GLOBAL_RANK: 5, MEMBER: 6/8
+[rank: 6] Seed set to 2048
+[rank: 1] Seed set to 2048
+[rank: 5] Seed set to 2048
+[rank: 7] Seed set to 2048
+[rank: 3] Seed set to 2048
+[rank: 4] Seed set to 2048
+----------------------------------------------------------------------------------------------------
+distributed_backend=nccl
+All distributed processes registered. Starting with 8 processes
+----------------------------------------------------------------------------------------------------
+
+[rank: 2] Seed set to 2048
+[rank: 0] Seed set to 2048
+Loaded iResNet model
+Loaded iResNet model
+Loaded iResNet model
+Loaded iResNet model
+Loaded iResNet model
+Loaded iResNet model
+Loaded iResNet model
+compatible keys in state_dictcompatible keys in state_dictcompatible keys in state_dict  917compatible keys in state_dict917   /917/   917917
+/
+ Check
+
+Check
+
+
+917
+
+Check
+
+ 
+917 / 917
+Check
+
+
+compatible keys in state_dictcompatible keys in state_dict 917 /  917
+917Check
+
+ 
+/ 917
+Check
+
+
+compatible keys in state_dict 917 / 917
+Check
+
+
+2026/12/07 13:33:12 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/07 13:33:12 INFO mlflow.store.db.utils: Updating database tables
+2026/12/07 13:33:13 INFO mlflow.tracking.fluent: Experiment with name 'work_261201_funface_fibo' does not exist. Creating a new experiment.
+<All keys matched successfully>
+Loaded pretrained model from /root/zhaokj/CVLface/cvlface/pretrained_models/recognition/adaface_ir101_webface12m/model.pt
+<All keys matched successfully>
+Loaded pretrained model from /root/zhaokj/CVLface/cvlface/pretrained_models/recognition/adaface_ir101_webface12m/model.pt
+<All keys matched successfully>
+Loaded pretrained model from /root/zhaokj/CVLface/cvlface/pretrained_models/recognition/adaface_ir101_webface12m/model.pt
+Loaded iResNet model
+compatible keys in state_dict 917 / 917
+Check
+
+
+<All keys matched successfully>
+Loaded pretrained model from /root/zhaokj/CVLface/cvlface/pretrained_models/recognition/adaface_ir101_webface12m/model.pt
+<All keys matched successfully>
+Loaded pretrained model from /root/zhaokj/CVLface/cvlface/pretrained_models/recognition/adaface_ir101_webface12m/model.pt
+<All keys matched successfully>
+Loaded pretrained model from /root/zhaokj/CVLface/cvlface/pretrained_models/recognition/adaface_ir101_webface12m/model.pt
+<All keys matched successfully>
+Loaded pretrained model from /root/zhaokj/CVLface/cvlface/pretrained_models/recognition/adaface_ir101_webface12m/model.pt
+<All keys matched successfully>
+Loaded pretrained model from /root/zhaokj/CVLface/cvlface/pretrained_models/recognition/adaface_ir101_webface12m/model.pt
+AugmentMXDatasetV2: augmentation_version=lm5_blur_gridsample_v2_numpy
+GridSampleAugmenterV2Numpy
+AugmentMXDatasetV2: augmentation_version=lm5_blur_gridsample_v2_numpy
+GridSampleAugmenterV2Numpy
+AugmentMXDatasetV2: augmentation_version=lm5_blur_gridsample_v2_numpy
+GridSampleAugmenterV2Numpy
+AugmentMXDatasetV2: augmentation_version=lm5_blur_gridsample_v2_numpy
+GridSampleAugmenterV2Numpy
+AugmentMXDatasetV2: augmentation_version=lm5_blur_gridsample_v2_numpy
+GridSampleAugmenterV2Numpy
+AugmentMXDatasetV2: augmentation_version=lm5_blur_gridsample_v2_numpy
+GridSampleAugmenterV2Numpy
+AugmentMXDatasetV2: augmentation_version=lm5_blur_gridsample_v2_numpy
+GridSampleAugmenterV2Numpy
+AugmentMXDatasetV2: augmentation_version=lm5_blur_gridsample_v2_numpy
+GridSampleAugmenterV2Numpy
+Apply peft
+trainable params: 65150912 || all params: 65150912 || trainable%: 100.00
+skip_center loading
+Apply peft
+trainable params: 65150912 || all params: 65150912 || trainable%: 100.00
+skip_center loading
+Apply peft
+trainable params: 65150912 || all params: 65150912 || trainable%: 100.00
+skip_center loading
+Apply peft
+trainable params: 65150912 || all params: 65150912 || trainable%: 100.00
+skip_center loading
+Apply peft
+Apply peft
+trainable params: 65150912 || all params: 65150912 || trainable%: 100.00
+skip_center loadingtrainable params: 65150912 || all params: 65150912 || trainable%: 100.00
+skip_center loading
+
+[speed] backbone: torch.compile per stage, body units ['0-2', '3-15', '16-45', '46-48'] + input_layer + output_layer
+Apply peft
+trainable params: 65150912 || all params: 65150912 || trainable%: 100.00
+skip_center loading
+Apply peft
+trainable params: 65150912 || all params: 65150912 || trainable%: 100.00
+skip_center loading
+[speed] backbone: torch.compile per stage, body units ['0-2', '3-15', '16-45', '46-48'] + input_layer + output_layer
+[speed] backbone: torch.compile per stage, body units ['0-2', '3-15', '16-45', '46-48'] + input_layer + output_layer
+[speed] backbone: torch.compile per stage, body units ['0-2', '3-15', '16-45', '46-48'] + input_layer + output_layer
+[speed] backbone: torch.compile per stage, body units ['0-2', '3-15', '16-45', '46-48'] + input_layer + output_layer
+[speed] CPU pinning: rank 1 (physical GPU 1) on logical CPUs [1, 57]; data workers use 96 logical CPUs outside the reserved ones
+Total params: 351280064
+Trainable params: 351280064
+Percentage of trainable params: 100.00%
+cosine scheduler
+[speed] backbone: torch.compile per stage, body units ['0-2', '3-15', '16-45', '46-48'] + input_layer + output_layer
+[speed] backbone: torch.compile per stage, body units ['0-2', '3-15', '16-45', '46-48'] + input_layer + output_layer
+[speed] backbone: torch.compile per stage, body units ['0-2', '3-15', '16-45', '46-48'] + input_layer + output_layer
+[speed] CPU pinning: rank 0 (physical GPU 0) on logical CPUs [0, 56]; data workers use 96 logical CPUs outside the reserved ones
+Total params: 351280064
+Trainable params: 351280064
+Percentage of trainable params: 100.00%
+cosine scheduler
+[speed] CPU pinning: rank 2 (physical GPU 2) on logical CPUs [2, 58]; data workers use 96 logical CPUs outside the reserved ones
+Total params: 351280064
+Trainable params: 351280064
+Percentage of trainable params: 100.00%
+cosine scheduler
+[speed] CPU pinning: rank 7 (physical GPU 7) on logical CPUs [31, 87]; data workers use 96 logical CPUs outside the reserved ones
+Total params: 351280064
+Trainable params: 351280064
+Percentage of trainable params: 100.00%
+cosine scheduler
+[speed] CPU pinning: rank 3 (physical GPU 3) on logical CPUs [3, 59]; data workers use 96 logical CPUs outside the reserved ones
+Total params: 351280064
+Trainable params: 351280064
+Percentage of trainable params: 100.00%
+cosine scheduler
+[speed] CPU pinning: rank 5 (physical GPU 5) on logical CPUs [29, 85]; data workers use 96 logical CPUs outside the reserved ones
+Total params: 351280064
+Trainable params: 351280064
+Percentage of trainable params: 100.00%
+cosine scheduler
+[speed] CPU pinning: rank 4 (physical GPU 4) on logical CPUs [28, 84]; data workers use 96 logical CPUs outside the reserved ones
+Total params: 351280064
+Trainable params: 351280064
+Percentage of trainable params: 100.00%
+cosine scheduler
+[speed] CPU pinning: rank 6 (physical GPU 6) on logical CPUs [30, 86]; data workers use 96 logical CPUs outside the reserved ones
+Total params: 351280064
+Trainable params: 351280064
+Percentage of trainable params: 100.00%
+cosine scheduler
+Verified DDP parameter correctness ✅Verified DDP parameter correctness ✅Verified DDP parameter correctness ✅
+
+Verified DDP parameter correctness ✅Verified DDP parameter correctness ✅Verified DDP parameter correctness ✅
+Verified DDP parameter correctness ✅
+
+
+
+Verified DDP parameter correctness ✅
+start at 0 and training for 3 epochs
+start at 0 and training for 3 epochsstart at 0 and training for 3 epochs
+start at 0 and training for 3 epochs
+
+start at 0 and training for 3 epochs
+start at 0 and training for 3 epochs
+start at 0 and training for 3 epochs
+copying files from /root/zhaokj/CVLface/cvlface/research/recognition/code/work_261201_funface_fibo
+copying files to /root/zhaokj/CVLface/cvlface/research/recognition/experiments/work_261201_funface_fibo/smoke_v4_s4_strat_fibo04_12-07_1
+/root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torch/utils/data/dataloader.py:430: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+/root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torch/utils/data/dataloader.py:430: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+/root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torch/utils/data/dataloader.py:430: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+/root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torch/utils/data/dataloader.py:430: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+/root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torch/utils/data/dataloader.py:430: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+/root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torch/utils/data/dataloader.py:430: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+/root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torch/utils/data/dataloader.py:430: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+start at 0 and training for 3 epochs
+Dataloader set epoch: 0
+  0%|          | 0/100 [00:00<?, ?it/s]
+Run Name smoke_v4_s4_strat_fibo04_12-07_1
+/root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torch/utils/data/dataloader.py:430: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+[pfc_strata] step 1 | classes sampled per step: all ranks ['rate=0.4 n=287702', 'rate=0.04 n=30838'] | this rank ['s0=74512'] | positive classes this step, this rank: [387, 0] | checked on every rank: counts as planned, positives in the index
+/root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torch/autograd/graph.py:882: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /pytorch/torch/csrc/autograd/input_buffer.cpp:240.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torch/autograd/graph.py:882: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /pytorch/torch/csrc/autograd/input_buffer.cpp:240.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torch/autograd/graph.py:882: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /pytorch/torch/csrc/autograd/input_buffer.cpp:240.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torch/autograd/graph.py:882: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /pytorch/torch/csrc/autograd/input_buffer.cpp:240.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torch/autograd/graph.py:882: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /pytorch/torch/csrc/autograd/input_buffer.cpp:240.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torch/autograd/graph.py:882: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /pytorch/torch/csrc/autograd/input_buffer.cpp:240.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torch/autograd/graph.py:882: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /pytorch/torch/csrc/autograd/input_buffer.cpp:240.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/root/anaconda3/envs/cvlface/lib/python3.12/site-packages/torch/autograd/graph.py:882: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /pytorch/torch/csrc/autograd/input_buffer.cpp:240.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   0%|          | 0/100 [01:05<?, ?it/s]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   1%|          | 1/100 [01:05<1:48:21, 65.67s/it]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   2%|▏         | 2/100 [01:06<45:03, 27.59s/it]  Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   3%|▎         | 3/100 [01:06<24:21, 15.07s/it]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   4%|▍         | 4/100 [01:06<14:41,  9.19s/it]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   5%|▌         | 5/100 [01:07<09:23,  5.94s/it]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   6%|▌         | 6/100 [01:08<06:46,  4.33s/it]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   7%|▋         | 7/100 [01:08<04:35,  2.97s/it]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   8%|▊         | 8/100 [01:08<03:10,  2.07s/it]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   9%|▉         | 9/100 [01:08<02:14,  1.48s/it]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:  10%|█         | 10/100 [01:08<01:36,  1.07s/it]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  10%|█         | 10/100 [01:09<01:36,  1.07s/it]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  11%|█         | 11/100 [01:09<01:11,  1.25it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  12%|█▏        | 12/100 [01:09<00:53,  1.64it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  13%|█▎        | 13/100 [01:09<00:41,  2.10it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  14%|█▍        | 14/100 [01:09<00:33,  2.60it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  15%|█▌        | 15/100 [01:09<00:27,  3.12it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  16%|█▌        | 16/100 [01:10<00:23,  3.62it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  17%|█▋        | 17/100 [01:10<00:20,  4.09it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  18%|█▊        | 18/100 [01:10<00:18,  4.49it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  19%|█▉        | 19/100 [01:10<00:16,  4.83it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  20%|██        | 20/100 [01:10<00:15,  5.08it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  20%|██        | 20/100 [01:10<00:15,  5.08it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  21%|██        | 21/100 [01:10<00:15,  5.22it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  22%|██▏       | 22/100 [01:11<00:14,  5.38it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  23%|██▎       | 23/100 [01:11<00:13,  5.51it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  24%|██▍       | 24/100 [01:11<00:13,  5.60it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  25%|██▌       | 25/100 [01:11<00:13,  5.61it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  26%|██▌       | 26/100 [01:11<00:13,  5.68it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  27%|██▋       | 27/100 [01:11<00:12,  5.75it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  28%|██▊       | 28/100 [01:12<00:12,  5.61it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  29%|██▉       | 29/100 [01:12<00:12,  5.69it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  30%|███       | 30/100 [01:12<00:12,  5.70it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  30%|███       | 30/100 [01:12<00:12,  5.70it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  31%|███       | 31/100 [01:12<00:12,  5.65it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  32%|███▏      | 32/100 [01:12<00:11,  5.72it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  33%|███▎      | 33/100 [01:12<00:11,  5.77it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  34%|███▍      | 34/100 [01:13<00:11,  5.77it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  35%|███▌      | 35/100 [01:13<00:11,  5.80it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  36%|███▌      | 36/100 [01:13<00:11,  5.80it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  37%|███▋      | 37/100 [01:13<00:10,  5.79it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  38%|███▊      | 38/100 [01:13<00:10,  5.80it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  39%|███▉      | 39/100 [01:13<00:10,  5.83it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  40%|████      | 40/100 [01:14<00:10,  5.83it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  40%|████      | 40/100 [01:14<00:10,  5.83it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  41%|████      | 41/100 [01:14<00:10,  5.77it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  42%|████▏     | 42/100 [01:14<00:10,  5.79it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  43%|████▎     | 43/100 [01:14<00:09,  5.82it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  44%|████▍     | 44/100 [01:14<00:09,  5.80it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  45%|████▌     | 45/100 [01:15<00:09,  5.81it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  46%|████▌     | 46/100 [01:15<00:09,  5.83it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  47%|████▋     | 47/100 [01:15<00:09,  5.83it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  48%|████▊     | 48/100 [01:15<00:08,  5.83it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  49%|████▉     | 49/100 [01:15<00:08,  5.82it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  50%|█████     | 50/100 [01:15<00:08,  5.78it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  50%|█████     | 50/100 [01:16<00:08,  5.78it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  51%|█████     | 51/100 [01:16<00:08,  5.72it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  52%|█████▏    | 52/100 [01:16<00:08,  5.64it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  53%|█████▎    | 53/100 [01:16<00:08,  5.66it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  54%|█████▍    | 54/100 [01:16<00:08,  5.70it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  55%|█████▌    | 55/100 [01:16<00:07,  5.74it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  56%|█████▌    | 56/100 [01:16<00:07,  5.74it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  57%|█████▋    | 57/100 [01:17<00:07,  5.76it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  58%|█████▊    | 58/100 [01:17<00:07,  5.77it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  59%|█████▉    | 59/100 [01:17<00:07,  5.77it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  60%|██████    | 60/100 [01:17<00:06,  5.77it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  60%|██████    | 60/100 [01:17<00:06,  5.77it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  61%|██████    | 61/100 [01:17<00:06,  5.71it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  62%|██████▏   | 62/100 [01:17<00:06,  5.70it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  63%|██████▎   | 63/100 [01:18<00:06,  5.74it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  64%|██████▍   | 64/100 [01:18<00:06,  5.74it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  65%|██████▌   | 65/100 [01:18<00:06,  5.78it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  66%|██████▌   | 66/100 [01:18<00:05,  5.80it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  67%|██████▋   | 67/100 [01:18<00:05,  5.80it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  68%|██████▊   | 68/100 [01:19<00:05,  5.81it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  69%|██████▉   | 69/100 [01:19<00:05,  5.79it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  70%|███████   | 70/100 [01:19<00:05,  5.81it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  70%|███████   | 70/100 [01:19<00:05,  5.81it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  71%|███████   | 71/100 [01:19<00:05,  5.75it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  72%|███████▏  | 72/100 [01:19<00:04,  5.76it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  73%|███████▎  | 73/100 [01:19<00:04,  5.78it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  74%|███████▍  | 74/100 [01:20<00:04,  5.79it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  75%|███████▌  | 75/100 [01:20<00:04,  5.82it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  76%|███████▌  | 76/100 [01:20<00:04,  5.81it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  77%|███████▋  | 77/100 [01:20<00:03,  5.83it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  78%|███████▊  | 78/100 [01:20<00:03,  5.85it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  79%|███████▉  | 79/100 [01:20<00:03,  5.85it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  80%|████████  | 80/100 [01:21<00:03,  5.83it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  80%|████████  | 80/100 [01:21<00:03,  5.83it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  81%|████████  | 81/100 [01:21<00:03,  5.76it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  82%|████████▏ | 82/100 [01:21<00:03,  5.80it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  83%|████████▎ | 83/100 [01:21<00:02,  5.77it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  84%|████████▍ | 84/100 [01:21<00:02,  5.80it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  85%|████████▌ | 85/100 [01:21<00:02,  5.81it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  86%|████████▌ | 86/100 [01:22<00:02,  5.76it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  87%|████████▋ | 87/100 [01:22<00:02,  5.79it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  88%|████████▊ | 88/100 [01:22<00:02,  5.81it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  89%|████████▉ | 89/100 [01:23<00:05,  2.05it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  90%|█████████ | 90/100 [01:23<00:03,  2.56it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  90%|█████████ | 90/100 [01:24<00:03,  2.56it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  91%|█████████ | 91/100 [01:24<00:02,  3.05it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  92%|█████████▏| 92/100 [01:25<00:04,  1.76it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  93%|█████████▎| 93/100 [01:25<00:03,  2.23it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  94%|█████████▍| 94/100 [01:25<00:02,  2.73it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  95%|█████████▌| 95/100 [01:25<00:01,  3.25it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  96%|█████████▌| 96/100 [01:25<00:01,  3.72it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  97%|█████████▋| 97/100 [01:26<00:00,  4.15it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  98%|█████████▊| 98/100 [01:26<00:00,  4.56it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  99%|█████████▉| 99/100 [01:26<00:00,  4.89it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500: 100%|██████████| 100/100 [01:26<00:00,  5.12it/s]Epoch Time: 1.50 minsEpoch Time: 1.50 minsEpoch Time: 1.50 mins
+Epoch Time: 1.50 minsEpoch Time: 1.50 minsEpoch Time: 1.50 minsEpoch Time: 1.50 minsEpoch Time: 1.50 mins
+
+
+
+
+
+
+Dataloader set epoch: 1
+
+  0%|          | 0/100 [00:00<?, ?it/s][AEpoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500: 100%|██████████| 100/100 [01:30<00:00,  1.11it/s]
+
+Run Name smoke_v4_s4_strat_fibo04_12-07_1
+
+Epoch 1 | Step 101 | Batch 0 | Speed 114 | LR 0.00014 | Loss 40.7500:   0%|          | 0/100 [00:05<?, ?it/s][A
+Epoch 1 | Step 101 | Batch 0 | Speed 114 | LR 0.00014 | Loss 40.7500:   1%|          | 1/100 [00:05<08:35,  5.20s/it][A
+Epoch 1 | Step 101 | Batch 0 | Speed 114 | LR 0.00014 | Loss 40.7500:   2%|▏         | 2/100 [00:05<03:47,  2.33s/it][A
+Epoch 1 | Step 101 | Batch 0 | Speed 114 | LR 0.00014 | Loss 40.7500:   3%|▎         | 3/100 [00:05<02:15,  1.39s/it][A
+Epoch 1 | Step 101 | Batch 0 | Speed 114 | LR 0.00014 | Loss 40.7500:   4%|▍         | 4/100 [00:05<01:27,  1.10it/s][A
+Epoch 1 | Step 101 | Batch 0 | Speed 114 | LR 0.00014 | Loss 40.7500:   5%|▌         | 5/100 [00:06<01:01,  1.55it/s][A
+Epoch 1 | Step 101 | Batch 0 | Speed 114 | LR 0.00014 | Loss 40.7500:   6%|▌         | 6/100 [00:06<00:45,  2.06it/s][A
+Epoch 1 | Step 101 | Batch 0 | Speed 114 | LR 0.00014 | Loss 40.7500:   7%|▋         | 7/100 [00:06<00:35,  2.61it/s][A
+Epoch 1 | Step 101 | Batch 0 | Speed 114 | LR 0.00014 | Loss 40.7500:   8%|▊         | 8/100 [00:06<00:29,  3.16it/s][A
+Epoch 1 | Step 101 | Batch 0 | Speed 114 | LR 0.00014 | Loss 40.7500:   9%|▉         | 9/100 [00:06<00:24,  3.67it/s][A
+Epoch 1 | Step 101 | Batch 0 | Speed 114 | LR 0.00014 | Loss 40.7500:  10%|█         | 10/100 [00:07<00:21,  4.14it/s][A
+Epoch 1 | Step 111 | Batch 10 | Speed 5933 | LR 0.00015 | Loss 41.0000:  10%|█         | 10/100 [00:07<00:21,  4.14it/s][A
+Epoch 1 | Step 111 | Batch 10 | Speed 5933 | LR 0.00015 | Loss 41.0000:  11%|█         | 11/100 [00:07<00:19,  4.49it/s][A
+Epoch 1 | Step 111 | Batch 10 | Speed 5933 | LR 0.00015 | Loss 41.0000:  12%|█▏        | 12/100 [00:07<00:18,  4.83it/s][A
+Epoch 1 | Step 111 | Batch 10 | Speed 5933 | LR 0.00015 | Loss 41.0000:  13%|█▎        | 13/100 [00:07<00:17,  5.00it/s][A
+Epoch 1 | Step 111 | Batch 10 | Speed 5933 | LR 0.00015 | Loss 41.0000:  14%|█▍        | 14/100 [00:07<00:16,  5.22it/s][A
+Epoch 1 | Step 111 | Batch 10 | Speed 5933 | LR 0.00015 | Loss 41.0000:  15%|█▌        | 15/100 [00:07<00:15,  5.36it/s][A
+Epoch 1 | Step 111 | Batch 10 | Speed 5933 | LR 0.00015 | Loss 41.0000:  16%|█▌        | 16/100 [00:08<00:15,  5.48it/s][A
+Epoch 1 | Step 111 | Batch 10 | Speed 5933 | LR 0.00015 | Loss 41.0000:  17%|█▋        | 17/100 [00:08<00:15,  5.53it/s][A
+Epoch 1 | Step 111 | Batch 10 | Speed 5933 | LR 0.00015 | Loss 41.0000:  18%|█▊        | 18/100 [00:08<00:14,  5.61it/s][A
+Epoch 1 | Step 111 | Batch 10 | Speed 5933 | LR 0.00015 | Loss 41.0000:  19%|█▉        | 19/100 [00:08<00:14,  5.63it/s][A
+Epoch 1 | Step 111 | Batch 10 | Speed 5933 | LR 0.00015 | Loss 41.0000:  20%|██        | 20/100 [00:08<00:14,  5.66it/s][A
+Epoch 1 | Step 121 | Batch 20 | Speed 5861 | LR 0.00017 | Loss 41.0000:  20%|██        | 20/100 [00:08<00:14,  5.66it/s][A
+Epoch 1 | Step 121 | Batch 20 | Speed 5861 | LR 0.00017 | Loss 41.0000:  21%|██        | 21/100 [00:08<00:14,  5.61it/s][A
+Epoch 1 | Step 121 | Batch 20 | Speed 5861 | LR 0.00017 | Loss 41.0000:  22%|██▏       | 22/100 [00:09<00:13,  5.66it/s][A
+Epoch 1 | Step 121 | Batch 20 | Speed 5861 | LR 0.00017 | Loss 41.0000:  23%|██▎       | 23/100 [00:09<00:13,  5.71it/s][A
+Epoch 1 | Step 121 | Batch 20 | Speed 5861 | LR 0.00017 | Loss 41.0000:  24%|██▍       | 24/100 [00:09<00:13,  5.70it/s][A
+Epoch 1 | Step 121 | Batch 20 | Speed 5861 | LR 0.00017 | Loss 41.0000:  25%|██▌       | 25/100 [00:09<00:13,  5.75it/s][A
+Epoch 1 | Step 121 | Batch 20 | Speed 5861 | LR 0.00017 | Loss 41.0000:  26%|██▌       | 26/100 [00:09<00:12,  5.76it/s][A
+Epoch 1 | Step 121 | Batch 20 | Speed 5861 | LR 0.00017 | Loss 41.0000:  27%|██▋       | 27/100 [00:09<00:12,  5.77it/s][A
+Epoch 1 | Step 121 | Batch 20 | Speed 5861 | LR 0.00017 | Loss 41.0000:  28%|██▊       | 28/100 [00:10<00:12,  5.80it/s][A
+Epoch 1 | Step 121 | Batch 20 | Speed 5861 | LR 0.00017 | Loss 41.0000:  29%|██▉       | 29/100 [00:10<00:12,  5.76it/s][A
+Epoch 1 | Step 121 | Batch 20 | Speed 5861 | LR 0.00017 | Loss 41.0000:  30%|███       | 30/100 [00:10<00:12,  5.77it/s][A
+Epoch 1 | Step 131 | Batch 30 | Speed 5939 | LR 0.00018 | Loss 41.0000:  30%|███       | 30/100 [00:10<00:12,  5.77it/s][A
+Epoch 1 | Step 131 | Batch 30 | Speed 5939 | LR 0.00018 | Loss 41.0000:  31%|███       | 31/100 [00:10<00:12,  5.70it/s][A
+Epoch 1 | Step 131 | Batch 30 | Speed 5939 | LR 0.00018 | Loss 41.0000:  32%|███▏      | 32/100 [00:10<00:11,  5.74it/s][A
+Epoch 1 | Step 131 | Batch 30 | Speed 5939 | LR 0.00018 | Loss 41.0000:  33%|███▎      | 33/100 [00:11<00:11,  5.74it/s][A
+Epoch 1 | Step 131 | Batch 30 | Speed 5939 | LR 0.00018 | Loss 41.0000:  34%|███▍      | 34/100 [00:11<00:11,  5.71it/s][A
+Epoch 1 | Step 131 | Batch 30 | Speed 5939 | LR 0.00018 | Loss 41.0000:  35%|███▌      | 35/100 [00:11<00:11,  5.74it/s][A
+Epoch 1 | Step 131 | Batch 30 | Speed 5939 | LR 0.00018 | Loss 41.0000:  36%|███▌      | 36/100 [00:11<00:11,  5.74it/s][A
+Epoch 1 | Step 131 | Batch 30 | Speed 5939 | LR 0.00018 | Loss 41.0000:  37%|███▋      | 37/100 [00:11<00:10,  5.76it/s][A
+Epoch 1 | Step 131 | Batch 30 | Speed 5939 | LR 0.00018 | Loss 41.0000:  38%|███▊      | 38/100 [00:11<00:10,  5.73it/s][A
+Epoch 1 | Step 131 | Batch 30 | Speed 5939 | LR 0.00018 | Loss 41.0000:  39%|███▉      | 39/100 [00:12<00:10,  5.74it/s][A
+Epoch 1 | Step 131 | Batch 30 | Speed 5939 | LR 0.00018 | Loss 41.0000:  40%|████      | 40/100 [00:12<00:10,  5.77it/s][A
+Epoch 1 | Step 141 | Batch 40 | Speed 5914 | LR 0.00020 | Loss 41.0000:  40%|████      | 40/100 [00:12<00:10,  5.77it/s][A
+Epoch 1 | Step 141 | Batch 40 | Speed 5914 | LR 0.00020 | Loss 41.0000:  41%|████      | 41/100 [00:12<00:10,  5.69it/s][A
+Epoch 1 | Step 141 | Batch 40 | Speed 5914 | LR 0.00020 | Loss 41.0000:  42%|████▏     | 42/100 [00:12<00:10,  5.72it/s][A
+Epoch 1 | Step 141 | Batch 40 | Speed 5914 | LR 0.00020 | Loss 41.0000:  43%|████▎     | 43/100 [00:12<00:09,  5.73it/s][A
+Epoch 1 | Step 141 | Batch 40 | Speed 5914 | LR 0.00020 | Loss 41.0000:  44%|████▍     | 44/100 [00:12<00:09,  5.75it/s][A
+Epoch 1 | Step 141 | Batch 40 | Speed 5914 | LR 0.00020 | Loss 41.0000:  45%|████▌     | 45/100 [00:13<00:09,  5.75it/s][A
+Epoch 1 | Step 141 | Batch 40 | Speed 5914 | LR 0.00020 | Loss 41.0000:  46%|████▌     | 46/100 [00:13<00:09,  5.77it/s][A
+Epoch 1 | Step 141 | Batch 40 | Speed 5914 | LR 0.00020 | Loss 41.0000:  47%|████▋     | 47/100 [00:13<00:09,  5.77it/s][A
+Epoch 1 | Step 141 | Batch 40 | Speed 5914 | LR 0.00020 | Loss 41.0000:  48%|████▊     | 48/100 [00:13<00:08,  5.80it/s][A
+Epoch 1 | Step 141 | Batch 40 | Speed 5914 | LR 0.00020 | Loss 41.0000:  49%|████▉     | 49/100 [00:13<00:08,  5.77it/s][A
+Epoch 1 | Step 141 | Batch 40 | Speed 5914 | LR 0.00020 | Loss 41.0000:  50%|█████     | 50/100 [00:13<00:08,  5.78it/s][A
+Epoch 1 | Step 151 | Batch 50 | Speed 5864 | LR 0.00021 | Loss 40.7500:  50%|█████     | 50/100 [00:14<00:08,  5.78it/s][A
+Epoch 1 | Step 151 | Batch 50 | Speed 5864 | LR 0.00021 | Loss 40.7500:  51%|█████     | 51/100 [00:14<00:08,  5.69it/s][A
+Epoch 1 | Step 151 | Batch 50 | Speed 5864 | LR 0.00021 | Loss 40.7500:  52%|█████▏    | 52/100 [00:14<00:08,  5.74it/s][A
+Epoch 1 | Step 151 | Batch 50 | Speed 5864 | LR 0.00021 | Loss 40.7500:  53%|█████▎    | 53/100 [00:14<00:08,  5.74it/s][A
+Epoch 1 | Step 151 | Batch 50 | Speed 5864 | LR 0.00021 | Loss 40.7500:  54%|█████▍    | 54/100 [00:14<00:08,  5.75it/s][A
+Epoch 1 | Step 151 | Batch 50 | Speed 5864 | LR 0.00021 | Loss 40.7500:  55%|█████▌    | 55/100 [00:14<00:07,  5.72it/s][A
+Epoch 1 | Step 151 | Batch 50 | Speed 5864 | LR 0.00021 | Loss 40.7500:  56%|█████▌    | 56/100 [00:15<00:07,  5.76it/s][A
+Epoch 1 | Step 151 | Batch 50 | Speed 5864 | LR 0.00021 | Loss 40.7500:  57%|█████▋    | 57/100 [00:15<00:07,  5.76it/s][A
+Epoch 1 | Step 151 | Batch 50 | Speed 5864 | LR 0.00021 | Loss 40.7500:  58%|█████▊    | 58/100 [00:15<00:07,  5.76it/s][A
+Epoch 1 | Step 151 | Batch 50 | Speed 5864 | LR 0.00021 | Loss 40.7500:  59%|█████▉    | 59/100 [00:15<00:07,  5.77it/s][A
+Epoch 1 | Step 151 | Batch 50 | Speed 5864 | LR 0.00021 | Loss 40.7500:  60%|██████    | 60/100 [00:15<00:06,  5.79it/s][A
+Epoch 1 | Step 161 | Batch 60 | Speed 5851 | LR 0.00022 | Loss 41.0000:  60%|██████    | 60/100 [00:15<00:06,  5.79it/s][A
+Epoch 1 | Step 161 | Batch 60 | Speed 5851 | LR 0.00022 | Loss 41.0000:  61%|██████    | 61/100 [00:15<00:06,  5.69it/s][A
+Epoch 1 | Step 161 | Batch 60 | Speed 5851 | LR 0.00022 | Loss 41.0000:  62%|██████▏   | 62/100 [00:16<00:06,  5.71it/s][A
+Epoch 1 | Step 161 | Batch 60 | Speed 5851 | LR 0.00022 | Loss 41.0000:  63%|██████▎   | 63/100 [00:16<00:06,  5.73it/s][A
+Epoch 1 | Step 161 | Batch 60 | Speed 5851 | LR 0.00022 | Loss 41.0000:  64%|██████▍   | 64/100 [00:16<00:06,  5.76it/s][A
+Epoch 1 | Step 161 | Batch 60 | Speed 5851 | LR 0.00022 | Loss 41.0000:  65%|██████▌   | 65/100 [00:16<00:06,  5.71it/s][A
+Epoch 1 | Step 161 | Batch 60 | Speed 5851 | LR 0.00022 | Loss 41.0000:  66%|██████▌   | 66/100 [00:16<00:05,  5.72it/s][A
+Epoch 1 | Step 161 | Batch 60 | Speed 5851 | LR 0.00022 | Loss 41.0000:  67%|██████▋   | 67/100 [00:16<00:05,  5.72it/s][A
+Epoch 1 | Step 161 | Batch 60 | Speed 5851 | LR 0.00022 | Loss 41.0000:  68%|██████▊   | 68/100 [00:17<00:05,  5.74it/s][A
+Epoch 1 | Step 161 | Batch 60 | Speed 5851 | LR 0.00022 | Loss 41.0000:  69%|██████▉   | 69/100 [00:17<00:05,  5.74it/s][A
+Epoch 1 | Step 161 | Batch 60 | Speed 5851 | LR 0.00022 | Loss 41.0000:  70%|███████   | 70/100 [00:17<00:05,  5.73it/s][A
+Epoch 1 | Step 171 | Batch 70 | Speed 5952 | LR 0.00024 | Loss 41.0000:  70%|███████   | 70/100 [00:17<00:05,  5.73it/s][A
+Epoch 1 | Step 171 | Batch 70 | Speed 5952 | LR 0.00024 | Loss 41.0000:  71%|███████   | 71/100 [00:17<00:05,  5.68it/s][A
+Epoch 1 | Step 171 | Batch 70 | Speed 5952 | LR 0.00024 | Loss 41.0000:  72%|███████▏  | 72/100 [00:17<00:04,  5.70it/s][A
+Epoch 1 | Step 171 | Batch 70 | Speed 5952 | LR 0.00024 | Loss 41.0000:  73%|███████▎  | 73/100 [00:18<00:04,  5.72it/s][A
+Epoch 1 | Step 171 | Batch 70 | Speed 5952 | LR 0.00024 | Loss 41.0000:  74%|███████▍  | 74/100 [00:18<00:04,  5.70it/s][A
+Epoch 1 | Step 171 | Batch 70 | Speed 5952 | LR 0.00024 | Loss 41.0000:  75%|███████▌  | 75/100 [00:18<00:04,  5.70it/s][A
+Epoch 1 | Step 171 | Batch 70 | Speed 5952 | LR 0.00024 | Loss 41.0000:  76%|███████▌  | 76/100 [00:18<00:04,  5.73it/s][A
+Epoch 1 | Step 171 | Batch 70 | Speed 5952 | LR 0.00024 | Loss 41.0000:  77%|███████▋  | 77/100 [00:18<00:04,  5.74it/s][A
+Epoch 1 | Step 171 | Batch 70 | Speed 5952 | LR 0.00024 | Loss 41.0000:  78%|███████▊  | 78/100 [00:18<00:03,  5.75it/s][A
+Epoch 1 | Step 171 | Batch 70 | Speed 5952 | LR 0.00024 | Loss 41.0000:  79%|███████▉  | 79/100 [00:19<00:03,  5.77it/s][A
+Epoch 1 | Step 171 | Batch 70 | Speed 5952 | LR 0.00024 | Loss 41.0000:  80%|████████  | 80/100 [00:19<00:03,  5.76it/s][A
+Epoch 1 | Step 181 | Batch 80 | Speed 5642 | LR 0.00025 | Loss 41.0000:  80%|████████  | 80/100 [00:19<00:03,  5.76it/s][A
+Epoch 1 | Step 181 | Batch 80 | Speed 5642 | LR 0.00025 | Loss 41.0000:  81%|████████  | 81/100 [00:19<00:03,  5.61it/s][A
+Epoch 1 | Step 181 | Batch 80 | Speed 5642 | LR 0.00025 | Loss 41.0000:  82%|████████▏ | 82/100 [00:19<00:03,  5.65it/s][A
+Epoch 1 | Step 181 | Batch 80 | Speed 5642 | LR 0.00025 | Loss 41.0000:  83%|████████▎ | 83/100 [00:19<00:02,  5.68it/s][A
+Epoch 1 | Step 181 | Batch 80 | Speed 5642 | LR 0.00025 | Loss 41.0000:  84%|████████▍ | 84/100 [00:19<00:02,  5.67it/s][A
+Epoch 1 | Step 181 | Batch 80 | Speed 5642 | LR 0.00025 | Loss 41.0000:  85%|████████▌ | 85/100 [00:20<00:02,  5.54it/s][A
+Epoch 1 | Step 181 | Batch 80 | Speed 5642 | LR 0.00025 | Loss 41.0000:  86%|████████▌ | 86/100 [00:20<00:02,  5.46it/s][A
+Epoch 1 | Step 181 | Batch 80 | Speed 5642 | LR 0.00025 | Loss 41.0000:  87%|████████▋ | 87/100 [00:20<00:02,  5.40it/s][A
+Epoch 1 | Step 181 | Batch 80 | Speed 5642 | LR 0.00025 | Loss 41.0000:  88%|████████▊ | 88/100 [00:20<00:02,  5.38it/s][A
+Epoch 1 | Step 181 | Batch 80 | Speed 5642 | LR 0.00025 | Loss 41.0000:  89%|████████▉ | 89/100 [00:20<00:01,  5.51it/s][A
+Epoch 1 | Step 181 | Batch 80 | Speed 5642 | LR 0.00025 | Loss 41.0000:  90%|█████████ | 90/100 [00:21<00:01,  5.47it/s][A
+Epoch 1 | Step 191 | Batch 90 | Speed 5079 | LR 0.00027 | Loss 41.0000:  90%|█████████ | 90/100 [00:21<00:01,  5.47it/s][A
+Epoch 1 | Step 191 | Batch 90 | Speed 5079 | LR 0.00027 | Loss 41.0000:  91%|█████████ | 91/100 [00:21<00:01,  5.19it/s][A
+Epoch 1 | Step 191 | Batch 90 | Speed 5079 | LR 0.00027 | Loss 41.0000:  92%|█████████▏| 92/100 [00:21<00:01,  5.40it/s][A
+Epoch 1 | Step 191 | Batch 90 | Speed 5079 | LR 0.00027 | Loss 41.0000:  93%|█████████▎| 93/100 [00:21<00:01,  5.53it/s][A
+Epoch 1 | Step 191 | Batch 90 | Speed 5079 | LR 0.00027 | Loss 41.0000:  94%|█████████▍| 94/100 [00:21<00:01,  5.57it/s][A
+Epoch 1 | Step 191 | Batch 90 | Speed 5079 | LR 0.00027 | Loss 41.0000:  95%|█████████▌| 95/100 [00:21<00:00,  5.65it/s][A
+Epoch 1 | Step 191 | Batch 90 | Speed 5079 | LR 0.00027 | Loss 41.0000:  96%|█████████▌| 96/100 [00:22<00:00,  5.63it/s][A
+Epoch 1 | Step 191 | Batch 90 | Speed 5079 | LR 0.00027 | Loss 41.0000:  97%|█████████▋| 97/100 [00:22<00:00,  5.69it/s][A
+Epoch 1 | Step 191 | Batch 90 | Speed 5079 | LR 0.00027 | Loss 41.0000:  98%|█████████▊| 98/100 [00:22<00:00,  5.74it/s][A
+Epoch 1 | Step 191 | Batch 90 | Speed 5079 | LR 0.00027 | Loss 41.0000:  99%|█████████▉| 99/100 [00:22<00:00,  5.71it/s][A
+Epoch 1 | Step 191 | Batch 90 | Speed 5079 | LR 0.00027 | Loss 41.0000: 100%|██████████| 100/100 [00:22<00:00,  5.75it/s][AEpoch Time: 0.44 minsEpoch Time: 0.44 minsEpoch Time: 0.44 minsEpoch Time: 0.44 minsEpoch Time: 0.44 minsEpoch Time: 0.44 minsEpoch Time: 0.44 minsEpoch Time: 0.44 mins
+
+
+
+
+
+
+
+Dataloader set epoch: 2
+  0%|          | 0/100 [00:00<?, ?it/s]Epoch 1 | Step 191 | Batch 90 | Speed 5079 | LR 0.00027 | Loss 41.0000: 100%|██████████| 100/100 [00:26<00:00,  3.75it/s]
+
+Run Name smoke_v4_s4_strat_fibo04_12-07_1
+Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   0%|          | 0/100 [00:05<?, ?it/s]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   1%|          | 1/100 [00:05<09:12,  5.58s/it]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   2%|▏         | 2/100 [00:05<03:55,  2.40s/it]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   3%|▎         | 3/100 [00:06<02:23,  1.48s/it]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   4%|▍         | 4/100 [00:06<01:31,  1.04it/s]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   5%|▌         | 5/100 [00:06<01:04,  1.48it/s]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   6%|▌         | 6/100 [00:06<00:47,  1.99it/s]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   7%|▋         | 7/100 [00:06<00:36,  2.52it/s]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   8%|▊         | 8/100 [00:06<00:29,  3.08it/s]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   9%|▉         | 9/100 [00:07<00:25,  3.61it/s]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:  10%|█         | 10/100 [00:07<00:22,  4.07it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  10%|█         | 10/100 [00:07<00:22,  4.07it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  11%|█         | 11/100 [00:07<00:20,  4.43it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  12%|█▏        | 12/100 [00:07<00:18,  4.78it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  13%|█▎        | 13/100 [00:07<00:17,  5.05it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  14%|█▍        | 14/100 [00:08<00:16,  5.28it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  15%|█▌        | 15/100 [00:08<00:15,  5.40it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  16%|█▌        | 16/100 [00:08<00:15,  5.49it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  17%|█▋        | 17/100 [00:08<00:14,  5.57it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  18%|█▊        | 18/100 [00:08<00:14,  5.62it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  19%|█▉        | 19/100 [00:08<00:14,  5.65it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  20%|██        | 20/100 [00:09<00:14,  5.69it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  20%|██        | 20/100 [00:09<00:14,  5.69it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  21%|██        | 21/100 [00:09<00:13,  5.67it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  22%|██▏       | 22/100 [00:09<00:13,  5.69it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  23%|██▎       | 23/100 [00:09<00:13,  5.70it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  24%|██▍       | 24/100 [00:09<00:13,  5.69it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  25%|██▌       | 25/100 [00:09<00:13,  5.69it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  26%|██▌       | 26/100 [00:10<00:12,  5.71it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  27%|██▋       | 27/100 [00:10<00:12,  5.68it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  28%|██▊       | 28/100 [00:10<00:12,  5.67it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  29%|██▉       | 29/100 [00:10<00:12,  5.70it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  30%|███       | 30/100 [00:10<00:12,  5.69it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  30%|███       | 30/100 [00:11<00:12,  5.69it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  31%|███       | 31/100 [00:11<00:12,  5.67it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  32%|███▏      | 32/100 [00:11<00:11,  5.69it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  33%|███▎      | 33/100 [00:11<00:11,  5.73it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  34%|███▍      | 34/100 [00:11<00:11,  5.75it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  35%|███▌      | 35/100 [00:11<00:11,  5.77it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  36%|███▌      | 36/100 [00:11<00:11,  5.78it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  37%|███▋      | 37/100 [00:12<00:10,  5.78it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  38%|███▊      | 38/100 [00:12<00:10,  5.79it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  39%|███▉      | 39/100 [00:12<00:10,  5.76it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  40%|████      | 40/100 [00:12<00:10,  5.78it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  40%|████      | 40/100 [00:12<00:10,  5.78it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  41%|████      | 41/100 [00:12<00:10,  5.71it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  42%|████▏     | 42/100 [00:12<00:10,  5.74it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  43%|████▎     | 43/100 [00:13<00:09,  5.75it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  44%|████▍     | 44/100 [00:13<00:09,  5.79it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  45%|████▌     | 45/100 [00:13<00:09,  5.79it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  46%|████▌     | 46/100 [00:13<00:09,  5.74it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  47%|████▋     | 47/100 [00:13<00:09,  5.72it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  48%|████▊     | 48/100 [00:13<00:09,  5.60it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  49%|████▉     | 49/100 [00:14<00:09,  5.34it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  50%|█████     | 50/100 [00:14<00:09,  5.14it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  50%|█████     | 50/100 [00:14<00:09,  5.14it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  51%|█████     | 51/100 [00:14<00:14,  3.39it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  52%|█████▏    | 52/100 [00:15<00:14,  3.34it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  53%|█████▎    | 53/100 [00:15<00:12,  3.87it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  54%|█████▍    | 54/100 [00:15<00:10,  4.31it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  55%|█████▌    | 55/100 [00:15<00:09,  4.65it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  56%|█████▌    | 56/100 [00:15<00:08,  4.95it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  57%|█████▋    | 57/100 [00:16<00:08,  5.17it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  58%|█████▊    | 58/100 [00:16<00:07,  5.33it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  59%|█████▉    | 59/100 [00:16<00:07,  5.47it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  60%|██████    | 60/100 [00:16<00:07,  5.49it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  60%|██████    | 60/100 [00:16<00:07,  5.49it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  61%|██████    | 61/100 [00:16<00:07,  5.52it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  62%|██████▏   | 62/100 [00:16<00:06,  5.59it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  63%|██████▎   | 63/100 [00:17<00:06,  5.62it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  64%|██████▍   | 64/100 [00:17<00:06,  5.67it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  65%|██████▌   | 65/100 [00:17<00:06,  5.69it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  66%|██████▌   | 66/100 [00:17<00:05,  5.74it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  67%|██████▋   | 67/100 [00:17<00:05,  5.76it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  68%|██████▊   | 68/100 [00:18<00:05,  5.78it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  69%|██████▉   | 69/100 [00:18<00:05,  5.75it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  70%|███████   | 70/100 [00:18<00:05,  5.75it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  70%|███████   | 70/100 [00:18<00:05,  5.75it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  71%|███████   | 71/100 [00:18<00:05,  5.69it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  72%|███████▏  | 72/100 [00:18<00:04,  5.69it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  73%|███████▎  | 73/100 [00:18<00:04,  5.72it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  74%|███████▍  | 74/100 [00:19<00:04,  5.72it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  75%|███████▌  | 75/100 [00:19<00:04,  5.75it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  76%|███████▌  | 76/100 [00:19<00:04,  5.77it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  77%|███████▋  | 77/100 [00:19<00:03,  5.76it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  78%|███████▊  | 78/100 [00:19<00:03,  5.77it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  79%|███████▉  | 79/100 [00:19<00:03,  5.76it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  80%|████████  | 80/100 [00:20<00:03,  5.63it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  80%|████████  | 80/100 [00:20<00:03,  5.63it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  81%|████████  | 81/100 [00:20<00:03,  5.47it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  82%|████████▏ | 82/100 [00:20<00:03,  5.45it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  83%|████████▎ | 83/100 [00:20<00:03,  5.42it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  84%|████████▍ | 84/100 [00:20<00:02,  5.50it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  85%|████████▌ | 85/100 [00:21<00:02,  5.57it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  86%|████████▌ | 86/100 [00:21<00:02,  5.63it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  87%|████████▋ | 87/100 [00:21<00:02,  5.66it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  88%|████████▊ | 88/100 [00:21<00:02,  5.72it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  89%|████████▉ | 89/100 [00:21<00:01,  5.75it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  90%|█████████ | 90/100 [00:21<00:01,  5.76it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  90%|█████████ | 90/100 [00:22<00:01,  5.76it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  91%|█████████ | 91/100 [00:22<00:01,  5.71it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  92%|█████████▏| 92/100 [00:22<00:01,  5.74it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  93%|█████████▎| 93/100 [00:22<00:01,  5.76it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  94%|█████████▍| 94/100 [00:22<00:01,  5.76it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  95%|█████████▌| 95/100 [00:22<00:00,  5.77it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  96%|█████████▌| 96/100 [00:22<00:00,  5.78it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  97%|█████████▋| 97/100 [00:23<00:00,  5.76it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  98%|█████████▊| 98/100 [00:23<00:00,  5.78it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  99%|█████████▉| 99/100 [00:23<00:00,  5.77it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500: 100%|██████████| 100/100 [00:23<00:00,  5.79it/s]Epoch Time: 0.46 minsEpoch Time: 0.46 minsEpoch Time: 0.46 minsEpoch Time: 0.46 minsEpoch Time: 0.46 minsEpoch Time: 0.46 minsEpoch Time: 0.46 minsEpoch Time: 0.46 mins
+
+
+
+
+
+
+
+Skip final evaluation
+done
+Skip final evaluation
+done
+Skip final evaluation
+done
+Skip final evaluation
+done
+Skip final evaluationSkip final evaluation
+
+donedone
+
+Skip final evaluation
+done
+Skip final evaluation
+done
+Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500: 100%|██████████| 100/100 [01:15<00:00,  1.33it/s]
+[smoke] fabric exit code: 0, 总耗时 5 分 15 秒 (含读索引/建分类器/编译/存一次性 checkpoint)
+[smoke] 提速开关的日志:
+2 compatible keys in state_dict 917 / 917
+1 compatible keys in state_dictcompatible keys in state_dict 917 /  917
+1 compatible keys in state_dictcompatible keys in state_dictcompatible keys in state_dict  917compatible keys in state_dict917   /917/   917917
+8 Loaded pretrained model from /root/zhaokj/CVLface/cvlface/pretrained_models/recognition/adaface_ir101_webface12m/model.pt
+8 [speed] backbone: torch.compile per stage, body units ['0-2', '3-15', '16-45', '46-48'] + input_layer + output_layer
+1 [speed] CPU pinning: rank 0 (physical GPU 0) on logical CPUs [0, 56]; data workers use 96 logical CPUs outside the reserved ones
+1 [speed] CPU pinning: rank 1 (physical GPU 1) on logical CPUs [1, 57]; data workers use 96 logical CPUs outside the reserved ones
+1 [speed] CPU pinning: rank 2 (physical GPU 2) on logical CPUs [2, 58]; data workers use 96 logical CPUs outside the reserved ones
+[smoke] 速度与 loss (每个 epoch 的最后几条; Speed = 全部卡合计 图/秒):
+Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500 | 2it/s
+Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500 | 0it/s
+Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500 | 4it/s
+Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000 | 9it/s
+Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000 | 2it/s
+Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000 | 9it/s
+Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000 | 2it/s
+Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000 | 7it/s
+Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000 | 9it/s
+Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000 | 4it/s
+Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000 | 6it/s
+Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000 | 8it/s
+Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000 | 5it/s
+Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500 | 3it/s
+Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500 | 7it/s
+Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500 | 5it/s
+Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500 | 2it/s
+Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500 | 0it/s
+Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500 | 7it/s
+Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500 | 3it/s
+Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500 | 6it/s
+Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500 | 2it/s
+Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500 | 5it/s
+Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500 | 6it/s
+[smoke] loss 轨迹 (每个记录点; 同种子同数据, 可与旧代码路径逐点对比):
+e0 b0:41.0000  e0 b10:41.0000  e0 b20:41.0000  e0 b30:41.0000  e0 b40:41.0000  e0 b50:40.7500  e0 b60:41.0000  e0 b70:40.7500  e0 b80:41.0000  e0 b90:40.7500  e1 b0:40.7500  e1 b10:41.0000  e1 b20:41.0000  e1 b30:41.0000  e1 b40:41.0000  e1 b50:40.7500  e1 b60:41.0000  e1 b70:41.0000  e1 b80:41.0000  e1 b90:41.0000  e2 b0:40.7500  e2 b10:40.7500  e2 b20:41.0000  e2 b30:41.0000  e2 b40:40.7500  e2 b50:41.0000  e2 b60:41.0000  e2 b70:41.0000  e2 b80:40.7500  e2 b90:40.7500  
+[smoke] 对照口径: 不分层的原配置在 v4 上 s1 (学习率升到 0.008) 第 80~90 步 Loss 从 41.5000 变 41.2500; 一直不动 = 分类器没在学.
+[smoke]   分层配置 (fibo 0.04) 每步负类少一半, 起始 Loss 应比原配置低, 同样看第 80~90 步前后是否开始下降.
+[smoke] 分层采样实况 (分类器自己打的 [pfc_strata] 行; all ranks 应是 rate=0.4 n=287702, rate=0.04 n=30838; 这一行在各卡上核对真实抽到的类数 = 名额、正类全在, 不符会直接报错; 没有这一节 = 走的不分层路径):
+[pfc_strata] step 1 | classes sampled per step: all ranks ['rate=0.4 n=287702', 'rate=0.04 n=30838'] | this rank ['s0=74512'] | positive classes this step, this rank: [387, 0] | checked on every rank: counts as planned, positives in the index
+[smoke] [pfc_strata] lines in log: 1
+[smoke] 各卡显存峰值 (MiB):
+gpu0=16422 gpu1=16424 gpu2=16424 gpu3=17526 gpu4=14464 gpu5=14464 gpu6=14466 gpu7=14464 
+[smoke] 存档与结束:
+      6 done
+      1 donedone
+      1 Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   0%|          | 0/100 [01:05<?, ?it/s]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   1%|          | 1/100 [01:05<1:48:21, 65.67s/it]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   2%|▏         | 2/100 [01:06<45:03, 27.59s/it]  Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   3%|▎         | 3/100 [01:06<24:21, 15.07s/it]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   4%|▍         | 4/100 [01:06<14:41,  9.19s/it]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   5%|▌         | 5/100 [01:07<09:23,  5.94s/it]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   6%|▌         | 6/100 [01:08<06:46,  4.33s/it]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   7%|▋         | 7/100 [01:08<04:35,  2.97s/it]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   8%|▊         | 8/100 [01:08<03:10,  2.07s/it]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:   9%|▉         | 9/100 [01:08<02:14,  1.48s/it]Epoch 0 | Step 1 | Batch 0 | Speed 16 | LR 0.00000 | Loss 41.0000:  10%|█         | 10/100 [01:08<01:36,  1.07s/it]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  10%|█         | 10/100 [01:09<01:36,  1.07s/it]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  11%|█         | 11/100 [01:09<01:11,  1.25it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  12%|█▏        | 12/100 [01:09<00:53,  1.64it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  13%|█▎        | 13/100 [01:09<00:41,  2.10it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  14%|█▍        | 14/100 [01:09<00:33,  2.60it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  15%|█▌        | 15/100 [01:09<00:27,  3.12it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  16%|█▌        | 16/100 [01:10<00:23,  3.62it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  17%|█▋        | 17/100 [01:10<00:20,  4.09it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  18%|█▊        | 18/100 [01:10<00:18,  4.49it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  19%|█▉        | 19/100 [01:10<00:16,  4.83it/s]Epoch 0 | Step 11 | Batch 10 | Speed 5915 | LR 0.00001 | Loss 41.0000:  20%|██        | 20/100 [01:10<00:15,  5.08it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  20%|██        | 20/100 [01:10<00:15,  5.08it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  21%|██        | 21/100 [01:10<00:15,  5.22it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  22%|██▏       | 22/100 [01:11<00:14,  5.38it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  23%|██▎       | 23/100 [01:11<00:13,  5.51it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  24%|██▍       | 24/100 [01:11<00:13,  5.60it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  25%|██▌       | 25/100 [01:11<00:13,  5.61it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  26%|██▌       | 26/100 [01:11<00:13,  5.68it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  27%|██▋       | 27/100 [01:11<00:12,  5.75it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  28%|██▊       | 28/100 [01:12<00:12,  5.61it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  29%|██▉       | 29/100 [01:12<00:12,  5.69it/s]Epoch 0 | Step 21 | Batch 20 | Speed 5938 | LR 0.00003 | Loss 41.0000:  30%|███       | 30/100 [01:12<00:12,  5.70it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  30%|███       | 30/100 [01:12<00:12,  5.70it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  31%|███       | 31/100 [01:12<00:12,  5.65it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  32%|███▏      | 32/100 [01:12<00:11,  5.72it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  33%|███▎      | 33/100 [01:12<00:11,  5.77it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  34%|███▍      | 34/100 [01:13<00:11,  5.77it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  35%|███▌      | 35/100 [01:13<00:11,  5.80it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  36%|███▌      | 36/100 [01:13<00:11,  5.80it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  37%|███▋      | 37/100 [01:13<00:10,  5.79it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  38%|███▊      | 38/100 [01:13<00:10,  5.80it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  39%|███▉      | 39/100 [01:13<00:10,  5.83it/s]Epoch 0 | Step 31 | Batch 30 | Speed 5905 | LR 0.00004 | Loss 41.0000:  40%|████      | 40/100 [01:14<00:10,  5.83it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  40%|████      | 40/100 [01:14<00:10,  5.83it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  41%|████      | 41/100 [01:14<00:10,  5.77it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  42%|████▏     | 42/100 [01:14<00:10,  5.79it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  43%|████▎     | 43/100 [01:14<00:09,  5.82it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  44%|████▍     | 44/100 [01:14<00:09,  5.80it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  45%|████▌     | 45/100 [01:15<00:09,  5.81it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  46%|████▌     | 46/100 [01:15<00:09,  5.83it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  47%|████▋     | 47/100 [01:15<00:09,  5.83it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  48%|████▊     | 48/100 [01:15<00:08,  5.83it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  49%|████▉     | 49/100 [01:15<00:08,  5.82it/s]Epoch 0 | Step 41 | Batch 40 | Speed 6036 | LR 0.00006 | Loss 41.0000:  50%|█████     | 50/100 [01:15<00:08,  5.78it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  50%|█████     | 50/100 [01:16<00:08,  5.78it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  51%|█████     | 51/100 [01:16<00:08,  5.72it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  52%|█████▏    | 52/100 [01:16<00:08,  5.64it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  53%|█████▎    | 53/100 [01:16<00:08,  5.66it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  54%|█████▍    | 54/100 [01:16<00:08,  5.70it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  55%|█████▌    | 55/100 [01:16<00:07,  5.74it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  56%|█████▌    | 56/100 [01:16<00:07,  5.74it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  57%|█████▋    | 57/100 [01:17<00:07,  5.76it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  58%|█████▊    | 58/100 [01:17<00:07,  5.77it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  59%|█████▉    | 59/100 [01:17<00:07,  5.77it/s]Epoch 0 | Step 51 | Batch 50 | Speed 5959 | LR 0.00007 | Loss 40.7500:  60%|██████    | 60/100 [01:17<00:06,  5.77it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  60%|██████    | 60/100 [01:17<00:06,  5.77it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  61%|██████    | 61/100 [01:17<00:06,  5.71it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  62%|██████▏   | 62/100 [01:17<00:06,  5.70it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  63%|██████▎   | 63/100 [01:18<00:06,  5.74it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  64%|██████▍   | 64/100 [01:18<00:06,  5.74it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  65%|██████▌   | 65/100 [01:18<00:06,  5.78it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  66%|██████▌   | 66/100 [01:18<00:05,  5.80it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  67%|██████▋   | 67/100 [01:18<00:05,  5.80it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  68%|██████▊   | 68/100 [01:19<00:05,  5.81it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  69%|██████▉   | 69/100 [01:19<00:05,  5.79it/s]Epoch 0 | Step 61 | Batch 60 | Speed 5938 | LR 0.00008 | Loss 41.0000:  70%|███████   | 70/100 [01:19<00:05,  5.81it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  70%|███████   | 70/100 [01:19<00:05,  5.81it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  71%|███████   | 71/100 [01:19<00:05,  5.75it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  72%|███████▏  | 72/100 [01:19<00:04,  5.76it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  73%|███████▎  | 73/100 [01:19<00:04,  5.78it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  74%|███████▍  | 74/100 [01:20<00:04,  5.79it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  75%|███████▌  | 75/100 [01:20<00:04,  5.82it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  76%|███████▌  | 76/100 [01:20<00:04,  5.81it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  77%|███████▋  | 77/100 [01:20<00:03,  5.83it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  78%|███████▊  | 78/100 [01:20<00:03,  5.85it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  79%|███████▉  | 79/100 [01:20<00:03,  5.85it/s]Epoch 0 | Step 71 | Batch 70 | Speed 5990 | LR 0.00010 | Loss 40.7500:  80%|████████  | 80/100 [01:21<00:03,  5.83it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  80%|████████  | 80/100 [01:21<00:03,  5.83it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  81%|████████  | 81/100 [01:21<00:03,  5.76it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  82%|████████▏ | 82/100 [01:21<00:03,  5.80it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  83%|████████▎ | 83/100 [01:21<00:02,  5.77it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  84%|████████▍ | 84/100 [01:21<00:02,  5.80it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  85%|████████▌ | 85/100 [01:21<00:02,  5.81it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  86%|████████▌ | 86/100 [01:22<00:02,  5.76it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  87%|████████▋ | 87/100 [01:22<00:02,  5.79it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  88%|████████▊ | 88/100 [01:22<00:02,  5.81it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  89%|████████▉ | 89/100 [01:23<00:05,  2.05it/s]Epoch 0 | Step 81 | Batch 80 | Speed 6001 | LR 0.00011 | Loss 41.0000:  90%|█████████ | 90/100 [01:23<00:03,  2.56it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  90%|█████████ | 90/100 [01:24<00:03,  2.56it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  91%|█████████ | 91/100 [01:24<00:02,  3.05it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  92%|█████████▏| 92/100 [01:25<00:04,  1.76it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  93%|█████████▎| 93/100 [01:25<00:03,  2.23it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  94%|█████████▍| 94/100 [01:25<00:02,  2.73it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  95%|█████████▌| 95/100 [01:25<00:01,  3.25it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  96%|█████████▌| 96/100 [01:25<00:01,  3.72it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  97%|█████████▋| 97/100 [01:26<00:00,  4.15it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  98%|█████████▊| 98/100 [01:26<00:00,  4.56it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500:  99%|█████████▉| 99/100 [01:26<00:00,  4.89it/s]Epoch 0 | Step 91 | Batch 90 | Speed 5880 | LR 0.00013 | Loss 40.7500: 100%|██████████| 100/100 [01:26<00:00,  5.12it/s]Epoch Time: 1.50 minsEpoch Time: 1.50 minsEpoch Time: 1.50 mins
+      1 Epoch 1 | Step 191 | Batch 90 | Speed 5079 | LR 0.00027 | Loss 41.0000: 100%|██████████| 100/100 [00:22<00:00,  5.75it/s][AEpoch Time: 0.44 minsEpoch Time: 0.44 minsEpoch Time: 0.44 minsEpoch Time: 0.44 minsEpoch Time: 0.44 minsEpoch Time: 0.44 minsEpoch Time: 0.44 minsEpoch Time: 0.44 mins
+      1 Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   0%|          | 0/100 [00:05<?, ?it/s]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   1%|          | 1/100 [00:05<09:12,  5.58s/it]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   2%|▏         | 2/100 [00:05<03:55,  2.40s/it]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   3%|▎         | 3/100 [00:06<02:23,  1.48s/it]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   4%|▍         | 4/100 [00:06<01:31,  1.04it/s]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   5%|▌         | 5/100 [00:06<01:04,  1.48it/s]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   6%|▌         | 6/100 [00:06<00:47,  1.99it/s]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   7%|▋         | 7/100 [00:06<00:36,  2.52it/s]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   8%|▊         | 8/100 [00:06<00:29,  3.08it/s]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:   9%|▉         | 9/100 [00:07<00:25,  3.61it/s]Epoch 2 | Step 201 | Batch 0 | Speed 109 | LR 0.00028 | Loss 40.7500:  10%|█         | 10/100 [00:07<00:22,  4.07it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  10%|█         | 10/100 [00:07<00:22,  4.07it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  11%|█         | 11/100 [00:07<00:20,  4.43it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  12%|█▏        | 12/100 [00:07<00:18,  4.78it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  13%|█▎        | 13/100 [00:07<00:17,  5.05it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  14%|█▍        | 14/100 [00:08<00:16,  5.28it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  15%|█▌        | 15/100 [00:08<00:15,  5.40it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  16%|█▌        | 16/100 [00:08<00:15,  5.49it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  17%|█▋        | 17/100 [00:08<00:14,  5.57it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  18%|█▊        | 18/100 [00:08<00:14,  5.62it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  19%|█▉        | 19/100 [00:08<00:14,  5.65it/s]Epoch 2 | Step 211 | Batch 10 | Speed 5936 | LR 0.00027 | Loss 40.7500:  20%|██        | 20/100 [00:09<00:14,  5.69it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  20%|██        | 20/100 [00:09<00:14,  5.69it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  21%|██        | 21/100 [00:09<00:13,  5.67it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  22%|██▏       | 22/100 [00:09<00:13,  5.69it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  23%|██▎       | 23/100 [00:09<00:13,  5.70it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  24%|██▍       | 24/100 [00:09<00:13,  5.69it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  25%|██▌       | 25/100 [00:09<00:13,  5.69it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  26%|██▌       | 26/100 [00:10<00:12,  5.71it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  27%|██▋       | 27/100 [00:10<00:12,  5.68it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  28%|██▊       | 28/100 [00:10<00:12,  5.67it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  29%|██▉       | 29/100 [00:10<00:12,  5.70it/s]Epoch 2 | Step 221 | Batch 20 | Speed 5994 | LR 0.00025 | Loss 41.0000:  30%|███       | 30/100 [00:10<00:12,  5.69it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  30%|███       | 30/100 [00:11<00:12,  5.69it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  31%|███       | 31/100 [00:11<00:12,  5.67it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  32%|███▏      | 32/100 [00:11<00:11,  5.69it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  33%|███▎      | 33/100 [00:11<00:11,  5.73it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  34%|███▍      | 34/100 [00:11<00:11,  5.75it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  35%|███▌      | 35/100 [00:11<00:11,  5.77it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  36%|███▌      | 36/100 [00:11<00:11,  5.78it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  37%|███▋      | 37/100 [00:12<00:10,  5.78it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  38%|███▊      | 38/100 [00:12<00:10,  5.79it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  39%|███▉      | 39/100 [00:12<00:10,  5.76it/s]Epoch 2 | Step 231 | Batch 30 | Speed 6010 | LR 0.00022 | Loss 41.0000:  40%|████      | 40/100 [00:12<00:10,  5.78it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  40%|████      | 40/100 [00:12<00:10,  5.78it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  41%|████      | 41/100 [00:12<00:10,  5.71it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  42%|████▏     | 42/100 [00:12<00:10,  5.74it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  43%|████▎     | 43/100 [00:13<00:09,  5.75it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  44%|████▍     | 44/100 [00:13<00:09,  5.79it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  45%|████▌     | 45/100 [00:13<00:09,  5.79it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  46%|████▌     | 46/100 [00:13<00:09,  5.74it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  47%|████▋     | 47/100 [00:13<00:09,  5.72it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  48%|████▊     | 48/100 [00:13<00:09,  5.60it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  49%|████▉     | 49/100 [00:14<00:09,  5.34it/s]Epoch 2 | Step 241 | Batch 40 | Speed 5942 | LR 0.00018 | Loss 40.7500:  50%|█████     | 50/100 [00:14<00:09,  5.14it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  50%|█████     | 50/100 [00:14<00:09,  5.14it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  51%|█████     | 51/100 [00:14<00:14,  3.39it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  52%|█████▏    | 52/100 [00:15<00:14,  3.34it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  53%|█████▎    | 53/100 [00:15<00:12,  3.87it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  54%|█████▍    | 54/100 [00:15<00:10,  4.31it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  55%|█████▌    | 55/100 [00:15<00:09,  4.65it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  56%|█████▌    | 56/100 [00:15<00:08,  4.95it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  57%|█████▋    | 57/100 [00:16<00:08,  5.17it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  58%|█████▊    | 58/100 [00:16<00:07,  5.33it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  59%|█████▉    | 59/100 [00:16<00:07,  5.47it/s]Epoch 2 | Step 251 | Batch 50 | Speed 1963 | LR 0.00014 | Loss 41.0000:  60%|██████    | 60/100 [00:16<00:07,  5.49it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  60%|██████    | 60/100 [00:16<00:07,  5.49it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  61%|██████    | 61/100 [00:16<00:07,  5.52it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  62%|██████▏   | 62/100 [00:16<00:06,  5.59it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  63%|██████▎   | 63/100 [00:17<00:06,  5.62it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  64%|██████▍   | 64/100 [00:17<00:06,  5.67it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  65%|██████▌   | 65/100 [00:17<00:06,  5.69it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  66%|██████▌   | 66/100 [00:17<00:05,  5.74it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  67%|██████▋   | 67/100 [00:17<00:05,  5.76it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  68%|██████▊   | 68/100 [00:18<00:05,  5.78it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  69%|██████▉   | 69/100 [00:18<00:05,  5.75it/s]Epoch 2 | Step 261 | Batch 60 | Speed 5969 | LR 0.00010 | Loss 41.0000:  70%|███████   | 70/100 [00:18<00:05,  5.75it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  70%|███████   | 70/100 [00:18<00:05,  5.75it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  71%|███████   | 71/100 [00:18<00:05,  5.69it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  72%|███████▏  | 72/100 [00:18<00:04,  5.69it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  73%|███████▎  | 73/100 [00:18<00:04,  5.72it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  74%|███████▍  | 74/100 [00:19<00:04,  5.72it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  75%|███████▌  | 75/100 [00:19<00:04,  5.75it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  76%|███████▌  | 76/100 [00:19<00:04,  5.77it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  77%|███████▋  | 77/100 [00:19<00:03,  5.76it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  78%|███████▊  | 78/100 [00:19<00:03,  5.77it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  79%|███████▉  | 79/100 [00:19<00:03,  5.76it/s]Epoch 2 | Step 271 | Batch 70 | Speed 5947 | LR 0.00006 | Loss 41.0000:  80%|████████  | 80/100 [00:20<00:03,  5.63it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  80%|████████  | 80/100 [00:20<00:03,  5.63it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  81%|████████  | 81/100 [00:20<00:03,  5.47it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  82%|████████▏ | 82/100 [00:20<00:03,  5.45it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  83%|████████▎ | 83/100 [00:20<00:03,  5.42it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  84%|████████▍ | 84/100 [00:20<00:02,  5.50it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  85%|████████▌ | 85/100 [00:21<00:02,  5.57it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  86%|████████▌ | 86/100 [00:21<00:02,  5.63it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  87%|████████▋ | 87/100 [00:21<00:02,  5.66it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  88%|████████▊ | 88/100 [00:21<00:02,  5.72it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  89%|████████▉ | 89/100 [00:21<00:01,  5.75it/s]Epoch 2 | Step 281 | Batch 80 | Speed 5460 | LR 0.00003 | Loss 40.7500:  90%|█████████ | 90/100 [00:21<00:01,  5.76it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  90%|█████████ | 90/100 [00:22<00:01,  5.76it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  91%|█████████ | 91/100 [00:22<00:01,  5.71it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  92%|█████████▏| 92/100 [00:22<00:01,  5.74it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  93%|█████████▎| 93/100 [00:22<00:01,  5.76it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  94%|█████████▍| 94/100 [00:22<00:01,  5.76it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  95%|█████████▌| 95/100 [00:22<00:00,  5.77it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  96%|█████████▌| 96/100 [00:22<00:00,  5.78it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  97%|█████████▋| 97/100 [00:23<00:00,  5.76it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  98%|█████████▊| 98/100 [00:23<00:00,  5.78it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500:  99%|█████████▉| 99/100 [00:23<00:00,  5.77it/s]Epoch 2 | Step 291 | Batch 90 | Speed 5978 | LR 0.00001 | Loss 40.7500: 100%|██████████| 100/100 [00:23<00:00,  5.79it/s]Epoch Time: 0.46 minsEpoch Time: 0.46 minsEpoch Time: 0.46 minsEpoch Time: 0.46 minsEpoch Time: 0.46 minsEpoch Time: 0.46 minsEpoch Time: 0.46 minsEpoch Time: 0.46 mins
+      1 Epoch Time: 1.50 minsEpoch Time: 1.50 minsEpoch Time: 1.50 minsEpoch Time: 1.50 minsEpoch Time: 1.50 mins
+[smoke] 报错/异常行 (若有):
+[smoke] 一次性输出已删除; 日志保留在 /root/zhaokj/CVLface/cvlface/research/recognition/code/work_261201_funface_fibo/smoke_261207/logs/smoke_v4_s4_strat_fibo04.log

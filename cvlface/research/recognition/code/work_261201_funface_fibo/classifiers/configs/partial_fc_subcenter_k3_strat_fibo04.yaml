@@ -1,0 +1,18 @@
+name: 'partial_fc'
+sample_rate: 0.4
+num_subcenters: 3
+# 分层采样 (2026-12-07, funface_fibo): 其余各项与 partial_fc_subcenter_k3_sample40.yaml 相同, 只多这一项.
+# 按全局类号把类切成两段, 每段各用自己的采样率; 每张卡每步在每段里各抽 int(采样率 × 该段本卡类数) 个类,
+# 本批正类必入选并占名额. train_rec_v4 里类号 0..719,261 是 34t+glint, 719,262 起是 fibo v2.
+#   第一段 0.4  = 和不分层时一样 (34t+glint 的类每步被抽中的概率不变)
+#   第二段 0.04 = fibo 的类被抽中的概率降到十分之一
+# 8 卡每步抽到的类: 34t+glint 287,702 + fibo 30,838 = 318,540 (不分层是 596,096, 按比例期望约 287,702 + 308,394).
+# 最后一段不写 max_label = 到类号末尾.
+# 训练日志里第 1 步及之后每 500 步有一行 [pfc_strata] (环境变量 PFC_STRATA_LOG_EVERY 改间隔): 各卡合计的名额, 以及本卡
+# 这一步的核对结果 (每段抽到的类数 = 名额、正类全在抽到的类里), 不符直接报错停训.
+class_strata:
+  - max_label: 719262
+    sample_rate: 0.4
+  - sample_rate: 0.04
+start_from: ''
+freeze: False

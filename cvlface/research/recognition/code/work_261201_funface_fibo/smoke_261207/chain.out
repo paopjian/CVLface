@@ -1,0 +1,9 @@
+[chain] 2026-12-07 13:20:17 start B_newcode_oldcfg_s1: code=work_261201_funface_fibo classifiers=configs/partial_fc_subcenter_k3_sample40.yaml stage=s1 batches=100
+[chain] 2026-12-07 13:23:51 SMOKE_B_newcode_oldcfg_s1_RC=0
+[chain] 2026-12-07 13:23:51 start C_newcode_newcfg_s1: code=work_261201_funface_fibo classifiers=configs/partial_fc_subcenter_k3_strat_fibo04.yaml stage=s1 batches=100
+[chain] 2026-12-07 13:27:23 SMOKE_C_newcode_newcfg_s1_RC=0
+[chain] 2026-12-07 13:27:23 start D_newcfg_s2: code=work_261201_funface_fibo classifiers=configs/partial_fc_subcenter_k3_strat_fibo04.yaml stage=s2 batches=100
+[chain] 2026-12-07 13:32:48 SMOKE_D_newcfg_s2_RC=0
+[chain] 2026-12-07 13:32:48 start E_newcfg_s4: code=work_261201_funface_fibo classifiers=configs/partial_fc_subcenter_k3_strat_fibo04.yaml stage=s4 batches=100
+[chain] 2026-12-07 13:38:06 SMOKE_E_newcfg_s4_RC=0
+[chain] 2026-12-07 13:38:06 done
