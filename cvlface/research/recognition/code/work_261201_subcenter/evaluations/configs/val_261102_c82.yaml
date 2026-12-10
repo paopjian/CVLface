@@ -1,0 +1,66 @@
+# train_v6 战役的 epoch 末验证集 (work_261102_subcenter):
+#   - 主三源 val 沿用 test_final_v2 口径 (34t/glint/enhance, 未改动)
+#   - 新增 fibo_val_rec_v1 (5,000 类 / 45,000 图, 从未匹配 ID 生成的 9 视图,
+#     新增强类型的在域验证; 对 v3 训练的模型旧 enhance val 可作"未见过该类增强"对照)
+# card8_2 本地: 数据根 /data1/dataset_260918 (训练集 train_rec_v2 与下列评估集同根);
+# 与 card8 的 val_261102.yaml 同内容, 仅 data_root 不同
+data_root: '/data1/dataset_260918'
+eval_every_n_epochs: 1
+per_epoch_evaluations: {
+  "work_260922_34t": {
+    'path': 'val_34t',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+  "work_260922_enhance": {
+    'path': 'val_enhance',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+  "work_260922_glint": {
+    'path': 'val_glint',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+  "work_261102_fibo_val": {
+    'path': 'fibo_val_rec_v1',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+   "cplfw": {
+    'path': 'facerec_val/cplfw',
+    'evaluation_type': 'verification',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 4
+  },
+  "calfw": {
+    'path': 'facerec_val/calfw',
+    'evaluation_type': 'verification',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 4
+  },
+  "agedb_30": {
+    'path': 'facerec_val/agedb_30',
+    'evaluation_type': 'verification',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 4
+  },
+  "tinyface": {
+    'path': 'facerec_val/tinyface_aligned_pad_0.1',
+    'evaluation_type': 'tinyface',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 4
+  },
+}

@@ -1,0 +1,13 @@
+# LAE 冒烟用: 只评 TinyFace, 检查带 LAE 分支的 checkpoint 能走通 ONNX/TRT 评估链路.
+# 路径与 val_v4.yaml 里的 tinyface 条目相同 (数据根 /data1/dataset_0918/rec).
+data_root: '/data1/dataset_0918/rec'
+eval_every_n_epochs: 1
+per_epoch_evaluations: {
+  "tinyface": {
+    'path': 'facerec_val/tinyface_aligned_pad_0.1',
+    'evaluation_type': 'tinyface',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 4
+  },
+}

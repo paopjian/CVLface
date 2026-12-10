@@ -1,0 +1,68 @@
+# 数据集构建 v4 (train_v8) 的 epoch 末验证集:
+#   - 主三源 val 沿用 test_final_v2 口径 (34t/glint/enhance, 未改动; enhance 仅作"未见过该类
+#     增强"的参照指标, 不在 v4 训练集里)
+#   - fibo 换成新版增强图的评估集 fibo_val_rec_v2 (45,352 类 / 408,168 图: 907,050 类按类
+#     划分的 5%, seed=2026); 它同时也在测试集 fibo_test_rec_v2 (留出的 15% 全量) 里,
+#     口径同主测试/评估集 (验证集 ⊆ 测试集). fibo_val_rec_v1 不再使用 —— v4 训练集包含
+#     v1 验证集里约 85% 的 ID, 两者分数不可比
+# 数据根统一在 /data1/dataset_0918/rec (与训练集 train_rec_v4 同根)
+data_root: '/data1/dataset_0918/rec'
+eval_every_n_epochs: 1
+per_epoch_evaluations: {
+  "work_260922_34t": {
+    'path': 'val_34t',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+  "work_260922_enhance": {
+    'path': 'val_enhance',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+  "work_260922_glint": {
+    'path': 'val_glint',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+  "work_261128_fibo_val_v2": {
+    'path': 'fibo_val_rec_v2',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+   "cplfw": {
+    'path': 'facerec_val/cplfw',
+    'evaluation_type': 'verification',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 4
+  },
+  "calfw": {
+    'path': 'facerec_val/calfw',
+    'evaluation_type': 'verification',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 4
+  },
+  "agedb_30": {
+    'path': 'facerec_val/agedb_30',
+    'evaluation_type': 'verification',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 4
+  },
+  "tinyface": {
+    'path': 'facerec_val/tinyface_aligned_pad_0.1',
+    'evaluation_type': 'tinyface',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 4
+  },
+}

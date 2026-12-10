@@ -1,0 +1,14 @@
+
+# train_rec_v2 @ card8_2 (本地副本): 与 card8 的 dataset_261102_train.yaml 完全同一数据集
+# (804,262 类 / 37,690,328 图), 仅 data_root 不同 —— card8 在 /data1/dataset_0918/rec,
+# card8_2 在 /data1/dataset_260918。指标键名沿用 work_260922_* / work_261102_* 口径。
+data_root: '/data1/dataset_260918'
+rec: 'train_rec_v2'
+color_space: 'RGB'
+num_classes: 804262
+num_image: 37690328
+
+repeated_sampling_cfg: null
+semi_sampling_cfg: null
+
+model_save_dir: ''

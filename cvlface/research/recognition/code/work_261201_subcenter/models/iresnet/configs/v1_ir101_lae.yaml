@@ -1,0 +1,17 @@
+input_size: [3, 112, 112]
+color_space: 'RGB'
+name: 'ir101'
+output_dim: 512
+start_from: ''
+freeze: False
+# LAE (Local Anchor Embedding, ICPR 2026) —— 自写实现, 见 models/iresnet/lae.py.
+# 没有 lae 段的配置 (v1_ir101.yaml) 行为不变.
+lae:
+  enabled: True
+  num_anchors: 12      # 论文取值 (它只试了 4/8/12/16, 没给数字)
+  tau: 1.0             # 注意力 softmax 的温度, 论文没给
+  init_std: 0.01       # 锚的初始化标准差, 论文没给
+  lambda_start: 0.10   # 第 0 轮的混合比例 (论文热身后的起点)
+  lambda_end: 0.50     # 第 ramp_epochs 轮起的混合比例, 之后不变, 推理也用它
+  ramp_epochs: 11      # 15 轮里前 12 轮线性升, 后 3 轮固定 (论文 36 轮: 8 热身 + 20 升 + 8 固定)
+  gamma_max: 0.01      # 熵正则系数, 与 lambda 同步从 0 线性升到该值 (论文取值)
