@@ -1,0 +1,22 @@
+
+# train_rec_v3 (2026-11-13, 数据集构建 v4): v2 基础上削减 glint 影响、只增强本地数据。
+# 504,068 类 / 30,293,942 图 (v2 = 804,262 类 / 37,690,328 图, 减少 300,194 类)。
+#
+# 【重要】类数 != v2 (504,068x3 != 804,262x3 行): 换用本数据集的训练阶段必须
+# 重建分类器 —— 不能加载 v2 阶段的分类器 checkpoint (形状校验直接报错, 这是
+# 保护)。s3 从随机初始化重训分类器即可 (backbone 仍从 s2 的 model.pt 续承),
+# 见 scripts/train/exp_261113_v3s34_card8.sh。
+#
+# 数据位置: card8 本地 /data1/dataset_260918/train_rec_v3 打包 (2026-11-13 07:44 完成,
+# train.rec 78.66G), /data1/dataset_0918/rec/train_rec_v3 为同一份数据 (bind);
+# card8_2 副本由 rsync 另行同步中, 与本配置无关。
+data_root: '/data1/dataset_0918/rec'
+rec: 'train_rec_v3'
+color_space: 'RGB'
+num_classes: 504068
+num_image: 30293942
+
+repeated_sampling_cfg: null
+semi_sampling_cfg: null
+
+model_save_dir: ''
