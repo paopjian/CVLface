@@ -1,0 +1,11 @@
+# 降维实验 (work_261113): 嵌入 512 -> 384 (折中档, 部署收益省 25% 库存/比对算力)。
+# body 结构与 v1_ir101 完全一致, 仅 output_layer 的 Linear 25088->384 + BN1d(384)。配套:
+#   - s1 用 pefts.target_modules=output_layer (新维度头随机初始化联训, body 冻结)
+#   - 512 维 WebFace12M 预训练权重加载时 output_layer.* 按形状过滤丢弃 (models/base)
+# 分类器 embedding_size 自动取 output_dim; 检索/1:1 全程余弦, 维度无关。
+input_size: [3, 112, 112]
+color_space: 'RGB'
+name: 'ir101'
+output_dim: 384
+start_from: ''
+freeze: False

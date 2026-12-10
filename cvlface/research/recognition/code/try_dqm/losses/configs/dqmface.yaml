@@ -1,0 +1,24 @@
+
+margin_loss_name: 'dqmface'
+
+# partialFC
+interclass_filtering_threshold: 0
+
+# adaface 兼容参数 (父类需要; DQM 不使用其自适应 margin 逻辑)
+m: 0.4
+h: 0.333
+t_alpha: 0.01
+
+# ---- DQM-Face (arXiv 2609.02644) ----
+embed_dim: 512
+alpha: 0.5        # q = alpha*q_sem + (1-alpha)*q_mag
+l_m: 0.35         # 吸引间隔下界 (paper)
+u_m: 0.8          # 吸引间隔上界 (paper)
+m2: 0.05          # 排斥间隔, four_stage 按阶段覆盖: s1/s2=0.05, s3=0.10, s4=0.15
+l_a: 20.0         # 幅度质量下界 — 校准自 adaface_webface12m@train_rec_v2 实测 p5=20.4
+u_a: 27.0         # 幅度质量上界 — 实测 p95=26.8 (paper 从零口径 10/110 在此失效)
+lambda_g: 0.0     # 幅度正则权重, 默认关: 1/n+n/u_a 最优点 sqrt(27)~5.2 会拉垮预训练 norm
+# m2 epoch 粒度课程 (train_opt.py 钩子读取; 单阶段 25ep 战役在启动脚本里覆盖,
+# 留 null 则不动作 — 分阶段战役走 four_stage 的按阶段注入)
+m2_values: null
+m2_bounds: null

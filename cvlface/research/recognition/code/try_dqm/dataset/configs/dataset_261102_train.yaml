@@ -1,0 +1,14 @@
+
+# train_v6 (数据集构建v3, 定版 2026-11-06): 剔除全部 enhance 源/id_enhance 合成图,
+# 新增 fibo 9 视图 85,000 类 (85% 入训练), 见 /root/zhaokj/cv_datapipe6/6.数据集构建/数据集构建v3.md
+# 804,262 类 = 719,262 旧档案 + 85,000 fibo (label 719,262..804,161 接续)
+data_root: '/data1/dataset_0918/rec'
+rec: 'train_rec_v2'
+color_space: 'RGB'
+num_classes: 804262
+num_image: 37690328
+
+repeated_sampling_cfg: null
+semi_sampling_cfg: null
+
+model_save_dir: ''
