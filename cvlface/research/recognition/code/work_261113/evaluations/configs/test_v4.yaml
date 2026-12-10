@@ -1,0 +1,61 @@
+# 数据集构建 v4 (train_v8) 的最终测试集:
+#   - 主三源 test 沿用 test_final_v2 口径 (34t/glint/enhance, 未改动) + test_1201 + IJBC;
+#     enhance 仅作参照指标, 不在 v4 训练集里
+#   - fibo 换成新版增强图的测试集 fibo_test_rec_v2 (136,057 类 / 1,224,513 图: 907,050 类按类
+#     划分留出的 15% 全量, seed=2026, 与训练集 fibo 770,993 类按类零交集). 评估集
+#     fibo_val_rec_v2 (45,352 类) 是它的子集, 口径同主测试/评估集 (验证集 ⊆ 测试集).
+#     fibo_test_rec_v1 不再使用 —— v4 训练集包含 v1 测试集里约 85% 的 ID, 两者分数不可比
+# 数据根统一在 /data1/dataset_0918/rec (与训练集 train_rec_v4 同根)
+data_root: '/data1/dataset_0918/rec'
+eval_every_n_epochs: 1
+per_epoch_evaluations: {
+  "work_260922_34t": {
+    'path': 'test_34t',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+  "work_260922_enhance": {
+    'path': 'test_enhance',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+  "work_260922_glint": {
+    'path': 'test_glint',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+  "work_261128_fibo_test_v2": {
+    'path': 'fibo_test_rec_v2',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+  "work_1201": {
+    'path': 'test_1201',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+   "IJBC_gt_aligned": {
+    'path': 'facerec_val/IJBC_gt_aligned',
+    'evaluation_type': 'ijbbc',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+  "ijbc": {
+    'path': 'facerec_val/IJBC_gt_aligned',
+    'evaluation_type': 'ijbc_custom',
+    'color_space': 'RGB',
+    'batch_size': 512,
+    'num_workers': 5
+  },
+}

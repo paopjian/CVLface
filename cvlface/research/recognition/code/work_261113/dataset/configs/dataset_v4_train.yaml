@@ -1,0 +1,16 @@
+
+# train_v8 (数据集构建v4, 定版 2026-11-28): 34t + glint 部分与 train_rec_v2 完全相同
+# (前 36,925,328 行逐字节一致, 标签 0..719,261 不变), fibo 换成新版增强图
+# id_fibo_enhance_rec_v2_907k (907,050 类) 的 85%, 旧 fibo v1 (85,000 类) 全部移出,
+# 见 /root/zhaokj/cv_datapipe6/6.数据集构建/数据集构建v4.md
+# 1,490,255 类 = 719,262 旧档案 + 770,993 fibo v2 (label 719,262..1,490,254 接续)
+data_root: '/data1/dataset_0918/rec'
+rec: 'train_rec_v4'
+color_space: 'RGB'
+num_classes: 1490255
+num_image: 43864265
+
+repeated_sampling_cfg: null
+semi_sampling_cfg: null
+
+model_save_dir: ''
