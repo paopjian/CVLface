@@ -1,0 +1,15 @@
+
+# train_v6 口径 (数据集构建 v3, 2026-11-06 定版, 见 card8:/root/zhaokj/cv_datapipe6/6.数据集构建/数据集构建v3.md)
+# = 旧 train_rec 剔除全部 enhance 源/id_enhance/纯 enhance 档 (−1,871,425 图) + 新增 fibo 9 视图 85,000 类 765,000 图
+# 34t 本体 29,223,815 (77.5%) + glint 7,396,386 (19.6%) + fibo 765,000 (2.0%) + ID 库原图 305,127 (0.8%)
+# 计数与 train_rec_v2/meta.json 一致; label 0..804261 连续 (tsv 第 3 列, 已实测核对)
+data_root: '/data1/dataset_260918'
+rec: 'train_rec_v2'
+color_space: 'RGB'
+num_classes: 804262
+num_image: 37690328
+
+repeated_sampling_cfg: null
+semi_sampling_cfg: null
+
+model_save_dir: ''
