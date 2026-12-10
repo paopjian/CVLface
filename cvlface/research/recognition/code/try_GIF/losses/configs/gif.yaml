@@ -1,0 +1,2 @@
+margin_loss_name: 'gif'
+# GIF (arXiv 2505.03012) keeps its loss inside the GIF classifier (classifiers/gif); nothing to set here.

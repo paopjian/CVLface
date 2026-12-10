@@ -1,0 +1,58 @@
+# train_v6 战役的最终测试集 (work_261102_subcenter):
+#   - 主三源 test 沿用 test_final_v2 口径 (34t/glint/enhance, 未改动) + test_1201 + IJBC
+#   - 新增 fibo_test_rec_v1 (10,000 类 / 90,000 图, 从未匹配 ID 生成的 9 视图,
+#     与训练集 fibo 85,000 类按类零交集, 新增强类型的在域测试)
+# 数据根统一在 /data1/dataset_0918/rec (与训练集 train_rec_v2 同根)
+data_root: '/data1/dataset_0918/rec'
+eval_every_n_epochs: 1
+per_epoch_evaluations: {
+  "work_261102_34t": {
+    'path': 'test_34t',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+  "work_261102_enhance": {
+    'path': 'test_enhance',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+  "work_261102_glint": {
+    'path': 'test_glint',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+  "work_261102_fibo_test": {
+    'path': 'fibo_test_rec_v1',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+  "work_1201": {
+    'path': 'test_1201',
+    'evaluation_type': 'custom_verification4',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+   "IJBC_gt_aligned": {
+    'path': 'facerec_val/IJBC_gt_aligned',
+    'evaluation_type': 'ijbbc',
+    'color_space': 'RGB',
+    'batch_size': 256,
+    'num_workers': 5
+  },
+  "ijbc": {
+    'path': 'facerec_val/IJBC_gt_aligned',
+    'evaluation_type': 'ijbc_custom',
+    'color_space': 'RGB',
+    'batch_size': 512,
+    'num_workers': 5
+  },
+}

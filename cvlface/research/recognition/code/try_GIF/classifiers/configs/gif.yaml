@@ -1,0 +1,14 @@
+name: 'gif'
+start_from: ''
+freeze: False
+
+# Fixed tables built before training (try_gif/spread_targets.py and build_codes.py), one row per identity id.
+targets: '/data2/zkj-data/try_gif/spread/targets_t2.npy'
+codes: '/data2/zkj-data/try_gif/codes/codes.npy'
+
+num_digits: 5        # digits per address code
+num_values: 20       # values per digit (v); 20^5 > 804,262 identities
+hidden_dim: 512      # width of the two hidden layers of a digit head
+scale: 16.0          # cosine-logit scale of the digit heads (not given in the paper)
+w_code: 1.0          # weight of the summed code-prediction cross-entropies (the paper: lambda_j = 1)
+w_regress: 1.0       # weight of the regression onto the code vector (the paper: gamma = 1)
