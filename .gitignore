@@ -172,3 +172,10 @@ cvlface/pretrained_models/recognition/
 *.bak*
 # wandb 运行记录兜底 (各工作区自带 .gitignore 已忽略)
 wandb/
+
+# ---- 影子工作区与降维调研产物排除 (2026-12-10) ----
+# work_eval_fibo_fix: 纯符号链接镜像工作区(指回 work_261201_funface), 入库无意义
+work_eval_fibo_fix/
+# dim_research 结果: 每工作区 ~1140 json(~260M), 结果在机器本地/wandb
+**/dim_research/results/
+**/dim_research/ckpts/
