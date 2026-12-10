@@ -1,0 +1,12 @@
+# SlackedFace (BMVC 2023 oral) — 无官方代码, 按论文实现, 超参取论文默认/最优
+# m=0.5 论文 ArcFace 式底 margin (本栈 adaface 基线为 0.4, 保留论文值);
+# s 由 get_margin_loss 硬编码 64 (论文 60); eta/tau/slope/reg_weight 均论文最优
+margin_loss_name: 'slackedface'
+interclass_filtering_threshold: 0
+m: 0.5
+h: 0.333
+t_alpha: 0.01
+eta: 0.1
+tau: 100.0
+slope: 6.0
+reg_weight: 0.1
